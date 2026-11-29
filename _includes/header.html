@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Umesh Kumar, home">
+      <span class="logo"><b>U</b><i>|k⟩</i></span><!---<span>Umesh Kumar</span>--->
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    {% assign current = page.section | default: page.title %}
+    <nav id="primary-navigation" aria-label="Primary navigation">
+      <a href="{{ '/publications/' | relative_url }}"{% if current == "Research" %} class="is-current" aria-current="page"{% endif %}>Research</a>
+      <a href="{{ '/notes/' | relative_url }}"{% if current == "Notes" %} class="is-current" aria-current="page"{% endif %}>Notes</a>
+      <a href="{{ '/teaching/' | relative_url }}"{% if current == "Teaching" %} class="is-current" aria-current="page"{% endif %}>Teaching</a>
+      <a href="{{ '/codes/' | relative_url }}"{% if current == "Codes" %} class="is-current" aria-current="page"{% endif %}>Codes</a>
+      <a href="{{ '/assets/files/Umesh_Kumar_CV_2026.pdf' | relative_url }}">CV</a>
+    </nav>
+  </div>
+</header>

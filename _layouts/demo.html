@@ -1,0 +1,17 @@
+---
+layout: default
+---
+{% comment %}
+  Page for one interactive demonstration. Front matter:
+    title, description
+    course: file name of the course in _teaching/ (for the back link)
+  Put the explanation and the demo's HTML/JS below the front matter.
+{% endcomment %}
+{% assign course = site.teaching | where: "slug", page.course | first %}
+<article class="simple-page page-width">
+  <p class="simple-back">{% if course %}<a href="{{ course.url | relative_url }}">← {{ course.title }}</a>{% else %}<a href="{{ '/teaching/' | relative_url }}">← Teaching</a>{% endif %}</p>
+  <p class="kicker">Demo</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.description %}<p class="simple-facts">{{ page.description }}</p>{% endif %}
+  {{ content }}
+</article>

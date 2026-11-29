@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% comment %}
+  One section of a course, read like a page of a book.
+  File: _sections/<course file name>/<section>.md, listed in that course's
+  `chapters:` as `page: <section>`. The course list decides the order, so
+  Previous / Next follow the contents. Front matter of the section file:
+    title          (optional; defaults to the title in the course list)
+  Write the section below the front matter (Markdown, maths in $...$).
+  A section file with no text yet is treated as "in preparation".
+{% endcomment %}
+{% assign parts = page.url | split: "/" %}
+{% assign course = site.teaching | where: "slug", parts[2] | first %}
+
+{% comment %} Walk the course contents in order and find this page and its neighbours. {% endcomment %}
+{% assign urls = "" | split: "" %}
+{% assign titles = "" | split: "" %}
+{% assign here = nil %}
+{% for chapter in course.chapters %}
+  {% for s in chapter.sections %}
+    {% if s.page %}
+      {% assign u = course.url | append: s.page | append: "/" %}
+      {% assign exists = site.sections | where: "url", u | first %}
+      {% assign written = exists.content | strip_html | strip %}
+      {% if exists and written != "" %}
+        {% if u == page.url %}
+          {% assign here = urls.size %}
+          {% assign chapter_no = forloop.parentloop.index %}
+          {% assign chapter_title = chapter.title %}
+          {% assign list_title = s.title %}
+          {% assign demo_slug = s.demo %}
+        {% endif %}
+        {% assign urls = urls | push: u %}
+        {% assign titles = titles | push: s.title %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{% if here != nil %}
+  {% assign prev_i = here | minus: 1 %}
+  {% assign next_i = here | plus: 1 %}
+{% endif %}
+{% assign demo = nil %}
+{% if demo_slug %}{% assign demo = site.demos | where: "slug", demo_slug | first %}{% endif %}
+
+<article class="simple-page page-width">
+  <p class="simple-back"><a href="{{ course.url | relative_url }}">← {{ course.title }}</a></p>
+  {% if chapter_title %}<p class="kicker">Chapter {{ chapter_no }} · {{ chapter_title }}</p>{% endif %}
+  <h1>{{ page.title | default: list_title }}</h1>
+  {% assign body = content | strip_html | strip %}
+  {% if body != "" %}
+  <div class="note-body">
+    {{ content }}
+  </div>
+  {% else %}
+  <p class="simple-muted">This section is being written.</p>
+  {% endif %}
+
+  {% if demo %}
+  <p class="simple-full">Interactive demo: <a href="{{ demo.url | relative_url }}">{{ demo.title }}</a></p>
+  {% endif %}
+
+  <nav class="section-nav" aria-label="Course sections">
+    {% if here != nil and here > 0 %}<a class="section-prev" href="{{ urls[prev_i] | relative_url }}"><span>← Previous</span>{{ titles[prev_i] }}</a>{% else %}<span></span>{% endif %}
+    {% if here != nil and next_i < urls.size %}<a class="section-next" href="{{ urls[next_i] | relative_url }}"><span>Next →</span>{{ titles[next_i] }}</a>{% else %}<a class="section-next" href="{{ course.url | relative_url }}"><span>Contents</span>{{ course.title }}</a>{% endif %}
+  </nav>
+</article>

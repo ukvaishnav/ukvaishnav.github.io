@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
+.DS_Store
+
+# Private PDFs: kept on this computer, never uploaded to GitHub
+assets/teaching/
+assets/notes/

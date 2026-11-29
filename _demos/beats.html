@@ -1,0 +1,99 @@
+---
+title: Beats
+course: 04-oscillation-and-waves
+description: Two tones of nearly equal frequency, plotted and played together.
+---
+<p>When two oscillations of nearly equal frequencies \(f_1\) and \(f_2\) are added, the sum is a fast oscillation at the average frequency whose amplitude rises and falls slowly:</p>
+<p>\[ \cos(2\pi f_1 t) + \cos(2\pi f_2 t) = 2\cos\!\big(\pi (f_1 - f_2)\, t\big)\,\cos\!\big(\pi (f_1 + f_2)\, t\big). \]</p>
+<p>The loudness peaks whenever the slow factor reaches \(\pm 1\), that is \(|f_1 - f_2|\) times per second. Change the frequencies below, and press <em>Play</em> to hear the beats.</p>
+
+<div class="demo-box">
+  <p class="simple-muted">First 25 ms: the two vibrations, slowly drifting out of step</p>
+  <canvas id="beats-zoom" width="900" height="170"></canvas>
+  <p class="simple-muted" style="margin-top:16px">One second: their sum, with the envelope</p>
+  <canvas id="beats-sum" width="900" height="200"></canvas>
+
+  <div class="demo-controls">
+    <label><span>Frequency \(f_1\) = <output id="f1-out">440</output> Hz</span>
+      <input id="f1" type="range" min="200" max="600" step="1" value="440"></label>
+    <label><span>Frequency \(f_2\) = <output id="f2-out">444</output> Hz</span>
+      <input id="f2" type="range" min="200" max="600" step="1" value="444"></label>
+    <button id="beats-play" type="button">Play</button>
+  </div>
+  <p class="demo-readout" id="beats-readout"></p>
+</div>
+
+<p><strong>Things to try.</strong> Set \(f_2 = f_1\): the beats disappear. Move \(f_2\) away slowly: the beats get faster, and beyond about 15 Hz the ear stops hearing them as beats and hears a rough tone instead. This is how musicians tune two strings to the same note.</p>
+
+<script>
+(function () {
+  var f1In = document.getElementById('f1'), f2In = document.getElementById('f2');
+  var zoom = document.getElementById('beats-zoom'), sum = document.getElementById('beats-sum');
+  var readout = document.getElementById('beats-readout'), playBtn = document.getElementById('beats-play');
+  var css = getComputedStyle(document.documentElement);
+  var teal = (css.getPropertyValue('--teal') || '#128d83').trim();
+  var ink = (css.getPropertyValue('--ink') || '#1d3344').trim();
+  var accent = '#d9704f';
+
+  function setup(c) {
+    var dpr = window.devicePixelRatio || 1, w = c.clientWidth || 900, h = c.height / c.width * w;
+    c.width = Math.round(w * dpr); c.height = Math.round(h * dpr);
+    var g = c.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { g: g, w: w, h: h };
+  }
+  function axis(p) {
+    p.g.clearRect(0, 0, p.w, p.h);
+    p.g.strokeStyle = '#cfdbdc'; p.g.lineWidth = 1;
+    p.g.beginPath(); p.g.moveTo(0, p.h / 2); p.g.lineTo(p.w, p.h / 2); p.g.stroke();
+  }
+  function curve(p, T, ymax, fn, colour, width, dash) {
+    var n = Math.max(2000, Math.round(p.w * 12)), g = p.g;
+    g.strokeStyle = colour; g.lineWidth = width; g.setLineDash(dash || []);
+    g.beginPath();
+    for (var i = 0; i <= n; i++) {
+      var t = T * i / n, x = p.w * i / n, y = p.h / 2 - fn(t) / ymax * (p.h / 2 - 8);
+      if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+    }
+    g.stroke(); g.setLineDash([]);
+  }
+
+  function draw() {
+    var f1 = +f1In.value, f2 = +f2In.value, df = Math.abs(f1 - f2), w = 2 * Math.PI;
+    document.getElementById('f1-out').textContent = f1;
+    document.getElementById('f2-out').textContent = f2;
+
+    var a = setup(zoom); axis(a);
+    curve(a, 0.025, 1.2, function (t) { return Math.cos(w * f1 * t); }, teal, 1.6);
+    curve(a, 0.025, 1.2, function (t) { return Math.cos(w * f2 * t); }, accent, 1.6);
+
+    var b = setup(sum); axis(b);
+    b.g.globalAlpha = 0.35;
+    curve(b, 1, 2.2, function (t) { return Math.cos(w * f1 * t) + Math.cos(w * f2 * t); }, ink, 0.6);
+    b.g.globalAlpha = 1;
+    var env = function (t) { return 2 * Math.abs(Math.cos(Math.PI * df * t)); };
+    curve(b, 1, 2.2, env, teal, 2, [6, 4]);
+    curve(b, 1, 2.2, function (t) { return -env(t); }, teal, 2, [6, 4]);
+
+    readout.innerHTML = df === 0
+      ? 'Equal frequencies: no beats.'
+      : 'Beat frequency |f₁ − f₂| = <strong>' + df + ' Hz</strong> · one beat every <strong>' +
+        Math.round(1000 / df) + ' ms</strong> · average tone ' + ((f1 + f2) / 2) + ' Hz';
+    if (audio) { audio.o1.frequency.value = f1; audio.o2.frequency.value = f2; }
+  }
+
+  var audio = null;
+  playBtn.addEventListener('click', function () {
+    if (audio) { audio.ctx.close(); audio = null; playBtn.textContent = 'Play'; return; }
+    var Ctx = window.AudioContext || window.webkitAudioContext; if (!Ctx) return;
+    var ctx = new Ctx(), gain = ctx.createGain(); gain.gain.value = 0.12; gain.connect(ctx.destination);
+    var o1 = ctx.createOscillator(), o2 = ctx.createOscillator();
+    o1.frequency.value = +f1In.value; o2.frequency.value = +f2In.value;
+    o1.connect(gain); o2.connect(gain); o1.start(); o2.start();
+    audio = { ctx: ctx, o1: o1, o2: o2 }; playBtn.textContent = 'Stop';
+  });
+
+  f1In.addEventListener('input', draw); f2In.addEventListener('input', draw);
+  window.addEventListener('resize', draw);
+  draw();
+})();
+</script>

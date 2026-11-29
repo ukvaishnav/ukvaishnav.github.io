@@ -1,0 +1,52 @@
+title: Umesh Kumar
+description: Statistical physicist working on nonequilibrium dynamics and transport
+url: https://ukvaishnav.in
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+
+collections:
+  research:
+    output: true
+    permalink: /publications/:name/
+  notes:
+    output: true
+    permalink: /notes/:name/
+  teaching:
+    output: true
+    permalink: /teaching/:name/
+  codes:
+    output: true
+    permalink: /codes/:name/
+  demos:
+    output: true
+    permalink: /demos/:name/
+  sections:
+    output: true
+    permalink: /teaching/:path/
+
+defaults:
+  - scope: { path: "", type: research }
+    values: { layout: research-project, section: Research, back_url: /publications/, back_label: All research }
+  - scope: { path: "", type: notes }
+    values: { layout: note, section: Notes, back_url: /notes/, back_label: All notes }
+  - scope: { path: "", type: teaching }
+    values: { layout: resource, section: Teaching, back_url: /teaching/, back_label: All teaching }
+  - scope: { path: "", type: sections }
+    values: { layout: section, section: Teaching }
+  - scope: { path: "", type: demos }
+    values: { layout: demo, section: Teaching }
+  - scope: { path: "", type: codes }
+    values: { layout: resource, section: Codes, back_url: /codes/, back_label: All codes }
+
+exclude:
+  - README.md
+  - README.txt
+  - REDESIGN_NOTES.md
+  - START_HERE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
+  - assets/teaching/   # private: ICTS course material (not published)
+  - assets/notes/      # private: PDF drafts of notes (not published)

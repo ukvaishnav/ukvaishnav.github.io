@@ -1,0 +1,49 @@
+# Landing-page timeline, newest first.
+# To add an event, copy a block and edit it. Fields:
+#   when:   text shown in the date column (e.g. "2027", "Mar 2027", "2027–present")
+#   kind:   Research, Teaching, or Education (small label above the title)
+#   title:  one line
+#   detail: optional, one or two sentences
+#   link:   optional, a page on this site (/publications/...) or a full URL
+
+- when: Jul 2026–present        # CHECK: start month and exact title (Research Associate / Research Assistant)
+  kind: Research
+  title: Research Associate, ICTS–TIFR, Bengaluru
+  detail: Continuing work on transport and fluctuating hydrodynamics in classical many-body systems, and turning the thesis into papers.
+
+- when: Jul 2026
+  kind: Education
+  title: Ph.D. thesis submitted, ICTS–TIFR, Bengaluru
+  detail: "Transport properties and hydrodynamic behavior of classical many-body systems. Advisor: Prof. Abhishek Dhar."
+
+- when: Feb 2026
+  kind: Research
+  title: Impurity dynamics in a zero-temperature gas
+  detail: With A. Dhar and P. L. Krapivsky, Journal of Statistical Mechanics (2026) 023216.
+  link: /publications/02-impurity-dynamics/
+
+- when: Jun 2024
+  kind: Research
+  title: Multiple attractors and diffusive transport in a periodically driven Klein–Gordon chain
+  detail: With S. Mishra, A. Kundu, and A. Dhar, Physical Review E 109, 064124 (2024).
+  link: /publications/01-driven-klein-gordon-chain/
+
+- when: 2022–2023
+  kind: Teaching
+  title: Teaching Assistant, ICTS–TIFR
+  detail: Advanced Statistical Mechanics, Introduction to Quantum Information, and An Introduction to Elasticity and Fluid Dynamics.
+
+- when: 2020                     # CHECK: year you joined the Ph.D. programme
+  kind: Education
+  title: Joined the Ph.D. programme at ICTS–TIFR, Bengaluru
+  detail: Nonequilibrium statistical mechanics and transport in classical many-body systems, with Prof. Abhishek Dhar.
+
+- when: 2014–2020
+  kind: Teaching
+  title: Physics faculty, IIT-JEE Main and Advanced
+  detail: Bansal Classes, Motion Education, and Aakash Educational Services. Mechanics, electromagnetism, thermodynamics, waves, optics, and modern physics for Class XI, XII, and repeater batches.
+
+- when: Jul 2009–May 2014
+  kind: Education
+  title: Integrated M.Sc. in Physics, IIT Kanpur
+  detail: "Thesis on entanglement of biphotons produced by spontaneous parametric down-conversion. Advisor: Prof. Anand Kumar Jha."

@@ -1,0 +1,12 @@
+{% comment %}
+  Sets `shown_notes`: the notes listed on the Notes tab and the home page.
+  A note is listed when it has some text below its front matter
+  and is not marked hidden: true. An empty note file is a draft.
+{% endcomment %}
+{% assign shown_notes = "" | split: "" %}
+{% for n in site.notes %}
+  {% unless n.hidden == true %}
+    {% assign body = n.content | strip_html | strip %}
+    {% if body != "" %}{% assign shown_notes = shown_notes | push: n %}{% endif %}
+  {% endunless %}
+{% endfor %}

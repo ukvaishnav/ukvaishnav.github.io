@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="reading">
+  <a class="back" href="{{ page.back_url | relative_url }}">← {{ page.back_label }}</a>
+  <p class="eyebrow">{{ page.section }}{% if page.topic %} · {{ page.topic }}{% endif %}</p>
+  <h1>{{ page.title }}</h1>
+  {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
+  <div class="prose">{{ content }}</div>
+</article>

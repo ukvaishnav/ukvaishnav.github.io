@@ -1,0 +1,77 @@
+---
+layout: default
+---
+{% comment %}
+  Course contents page. Front matter (see _teaching/01-thermodynamics-and-statistical-mechanics.md):
+    complete: true            listed under Courses on the Teaching tab
+    preparing: true           listed under In preparation
+    level, taught             one line of facts under the title
+    description               one or two lines under the title
+    hero_image, hero_alt      picture at the top (default: the Teaching picture)
+    chapters:                 the contents, in reading order
+      - title: Thermodynamics
+        sections:
+          - title: Basic thermodynamics
+            page: basic-thermodynamics   a file _sections/<this course file name>/basic-thermodynamics.md
+                                         (linked once it has some text)
+            demo: beats                  optional: a demo in _demos/
+          - title: ...                   a section with no page yet shows "in preparation"
+  Text below the front matter is "How this course came about".
+{% endcomment %}
+<header class="section-masthead page-width">
+  <div>
+    <p class="simple-back"><a href="{{ '/teaching/' | relative_url }}">← Teaching</a></p>
+    <p class="kicker">Course notes</p>
+    <h1>{{ page.title }}</h1>
+    {% assign facts = "" | split: "" %}
+    {% if page.taught %}{% assign facts = facts | push: page.taught %}{% endif %}
+    {% if page.level %}{% assign facts = facts | push: page.level %}{% endif %}
+    {% unless page.complete %}{% assign facts = facts | push: "Notes in preparation" %}{% endunless %}
+    {% if facts.size > 0 %}<p class="simple-facts">{{ facts | join: " · " }}</p>{% endif %}
+    {% if page.description %}<p class="lead">{{ page.description }}</p>{% endif %}
+  </div>
+  <img src="{{ page.hero_image | default: '/assets/images/sections/teaching.svg' | relative_url }}" alt="{{ page.hero_alt | default: page.title }}">
+</header>
+
+<article class="simple-page page-width">
+  {% assign story = content | strip %}
+  {% if story != "" %}
+  <h2 id="about">How this course came about</h2>
+  {{ content }}
+  {% elsif page.intro %}
+  <p>{{ page.intro }}</p>
+  {% endif %}
+
+  {% if page.chapters %}
+  {% comment %} First section page, for the "Start reading" link {% endcomment %}
+  {% assign first = nil %}
+  {% for chapter in page.chapters %}{% for s in chapter.sections %}{% if s.page and first == nil %}
+    {% assign u = page.url | append: s.page | append: "/" %}{% assign cand = site.sections | where: "url", u | first %}{% assign written = cand.content | strip_html | strip %}{% if cand and written != "" %}{% assign first = cand %}{% endif %}
+  {% endif %}{% endfor %}{% endfor %}
+
+  <h2 id="contents">Contents</h2>
+  {% if first %}<p><a href="{{ first.url | relative_url }}">Start reading →</a></p>{% endif %}
+  <ol class="course-chapters">
+    {% for chapter in page.chapters %}
+    <li><strong>{{ chapter.title }}</strong>
+      {% if chapter.sections %}
+      <ol>
+        {% for s in chapter.sections %}
+        {% assign sec = nil %}
+        {% if s.page %}{% assign u = page.url | append: s.page | append: "/" %}{% assign sec = site.sections | where: "url", u | first %}{% assign written = sec.content | strip_html | strip %}{% if written == "" %}{% assign sec = nil %}{% endif %}{% endif %}
+        {% assign demo = nil %}
+        {% if s.demo %}{% assign demo = site.demos | where: "slug", s.demo | first %}{% endif %}
+        <li>{% if sec %}<a href="{{ sec.url | relative_url }}">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}{% if demo %} · <a href="{{ demo.url | relative_url }}">demo</a>{% endif %}{% unless sec or demo %} <span class="simple-pending">in preparation</span>{% endunless %}</li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% elsif page.syllabus %}
+  <h2 id="syllabus">Syllabus</h2>
+  <ol>
+    {% for topic in page.syllabus %}<li>{{ topic }}</li>{% endfor %}
+  </ol>
+  {% endif %}
+</article>
