@@ -8,3 +8,4 @@ vendor/
 # Private PDFs: kept on this computer, never uploaded to GitHub
 assets/teaching/
 assets/notes/
+.jekyll-metadata
