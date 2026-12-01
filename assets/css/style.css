@@ -1054,7 +1054,7 @@ p {
 /* Plain pages: course notes and teaching */
 .simple-page {
   padding-bottom: 60px;
-  padding-top: 40px;
+  padding-top: 30px;
 }
 .simple-page h1 {
   border-bottom: 1px solid var(--line);

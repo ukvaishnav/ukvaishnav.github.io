@@ -1,0 +1,3 @@
+---
+title: Degrees of freedom
+---
