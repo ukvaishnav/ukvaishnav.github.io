@@ -1,5 +1,6 @@
 ---
 title: Thermodynamics and Statistical Mechanics
+permalink: /teaching/tsm/
 order: 1
 layout: course-notes
 preparing: true        # listed under "In preparation"; replace with `complete: true` when finished

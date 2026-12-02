@@ -1,0 +1,12 @@
+{%- comment -%}
+  Outputs the URL of the section page whose file name is include.slug.
+  Used by the course-section layout; expects `section_pages` to be set.
+{%- endcomment -%}
+{%- for p in section_pages -%}
+  {%- if p.slug -%}
+    {%- assign pslug = p.slug -%}
+  {%- else -%}
+    {%- assign pslug = p.name | split: "." | first -%}
+  {%- endif -%}
+  {%- if pslug == include.slug -%}{{ p.url | relative_url }}{%- break -%}{%- endif -%}
+{%- endfor -%}

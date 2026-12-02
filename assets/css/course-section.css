@@ -1,0 +1,125 @@
+/* Course section pages — minimal, book-like.
+   Change --accent to match the teal of your logo. */
+
+.section-page {
+  --accent: #0f766e;
+  --muted: #6b7280;
+  --rule: #e5e7eb;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* Header ---------------------------------------------------------------- */
+
+.section-crumb {
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+.section-crumb a::before { content: "← "; }
+
+.section-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.section-header h1 { margin: 0 0 0.5rem; }
+
+.section-num {
+  color: var(--accent);
+  font-weight: 400;
+  margin-right: 0.3em;
+}
+
+.section-meta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* Body ------------------------------------------------------------------ */
+
+.section-body { margin-top: 2rem; line-height: 1.7; }
+
+.section-body h2 {
+  margin-top: 2.75rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--rule);
+}
+.section-body h3 { margin-top: 2rem; }
+
+/* Blockquotes are used for definitions and key statements. */
+.section-body blockquote {
+  margin: 1.5rem 0;
+  padding: 0.5rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: rgba(15, 118, 110, 0.05);
+  color: inherit;
+}
+.section-body blockquote p { margin: 0.4rem 0; }
+
+.section-body table {
+  width: 100%;
+  margin: 1.5rem 0;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.section-body th,
+.section-body td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+.section-body th { border-bottom-width: 2px; }
+
+/* Collapsible answers. */
+.section-body details {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+.section-body summary { cursor: pointer; font-weight: 600; }
+.section-body details[open] summary { margin-bottom: 0.5rem; }
+
+/* Long displayed equations scroll instead of overflowing on phones. */
+.section-body mjx-container[display="true"],
+.section-body .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Previous / contents / next -------------------------------------------- */
+
+.section-pager {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 1rem;
+  align-items: end;
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.95rem;
+}
+.pager-next { text-align: right; }
+.pager-contents { text-align: center; }
+.pager-label {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.section-feedback {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .section-pager { grid-template-columns: 1fr 1fr; }
+  .pager-contents { grid-column: 1 / -1; order: 3; }
+}

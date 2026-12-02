@@ -1,0 +1,115 @@
+---
+layout: default
+---
+{%- comment -%}
+  Layout for one section of a course (one page of the "book").
+
+  A section page needs only:
+    ---
+    title: Degrees of freedom
+    layout: course-section
+    ---
+  It is matched to its course by file name: dofs.md is the section whose
+  `page:` is `dofs` in a course page that uses `layout: course-notes`.
+  Chapter and section numbers, previous/next links and the link back to
+  the course are all worked out from that course's `chapters:` list.
+{%- endcomment -%}
+
+{%- if page.slug -%}
+  {%- assign slug = page.slug -%}
+{%- else -%}
+  {%- assign slug = page.name | split: "." | first -%}
+{%- endif -%}
+
+{%- assign all_docs = site.pages | concat: site.documents -%}
+{%- assign courses = all_docs | where: "layout", "course-notes" -%}
+{%- assign section_pages = all_docs | where: "layout", "course-section" -%}
+
+{%- comment -%} Find the course that lists this page. {%- endcomment -%}
+{%- assign course = nil -%}
+{%- for c in courses -%}
+  {%- for ch in c.chapters -%}
+    {%- for s in ch.sections -%}
+      {%- if s.page == slug -%}{%- assign course = c -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endfor -%}
+
+{%- comment -%} Locate this section and its linked neighbours. {%- endcomment -%}
+{%- assign found = false -%}
+{%- assign prev = nil -%}
+{%- assign next = nil -%}
+{%- if course -%}
+  {%- for ch in course.chapters -%}
+    {%- assign ch_num = forloop.index -%}
+    {%- for s in ch.sections -%}
+      {%- if s.page -%}
+        {%- if found and next == nil -%}{%- assign next = s -%}{%- endif -%}
+        {%- if s.page == slug -%}
+          {%- assign found = true -%}
+          {%- assign chapter = ch -%}
+          {%- assign chapter_num = ch_num -%}
+          {%- assign section_num = forloop.index -%}
+        {%- elsif found == false -%}
+          {%- assign prev = s -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endif -%}
+
+<link rel="stylesheet" href="{{ '/assets/css/course-section.css' | relative_url }}">
+
+<article class="section-page">
+
+  {%- if course %}
+  <nav class="section-crumb" aria-label="Course">
+    <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
+  </nav>
+  {%- endif %}
+
+  <header class="section-header">
+    {%- if found %}
+    <p class="section-kicker">Chapter {{ chapter_num }} · {{ chapter.title }}</p>
+    {%- endif %}
+    <h1>{% if found %}<span class="section-num">{{ chapter_num }}.{{ section_num }}</span> {% endif %}{{ page.title }}</h1>
+    {%- if page.updated %}
+    <p class="section-meta">Last updated {{ page.updated | date: "%-d %B %Y" }}</p>
+    {%- endif %}
+  </header>
+
+  <div class="section-body">
+    {{ content }}
+  </div>
+
+  {%- if course %}
+  <nav class="section-pager" aria-label="Sections">
+    <div class="pager-prev">
+      {%- if prev %}
+      <a href="{% include section-url.html slug=prev.page %}">
+        <span class="pager-label">← Previous</span>{{ prev.title }}
+      </a>
+      {%- endif %}
+    </div>
+    <div class="pager-contents">
+      <a href="{{ course.url | relative_url }}">Contents</a>
+    </div>
+    <div class="pager-next">
+      {%- if next %}
+      <a href="{% include section-url.html slug=next.page %}">
+        <span class="pager-label">Next →</span>{{ next.title }}
+      </a>
+      {%- endif %}
+    </div>
+  </nav>
+
+  {%- assign feedback = course.feedback_form | default: site.feedback_form -%}
+  {%- if feedback %}
+  <p class="section-feedback">
+    Spotted an error or have a suggestion? Please let me know through this
+    <a href="{{ feedback }}">feedback form</a>.
+  </p>
+  {%- endif %}
+  {%- endif %}
+
+</article>
