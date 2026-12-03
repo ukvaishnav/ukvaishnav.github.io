@@ -1,6 +1,5 @@
 ---
 title: Dual description
-permalink: /teaching/tsm/dual-description/
 layout: course-section
 ---
 

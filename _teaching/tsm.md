@@ -14,9 +14,15 @@ chapters:
       - title: Degrees of freedom
         page: dofs
       - title: Internal energy
+        page: internal-energy
+      - title: Equipartition theorem
+        page: equipartition
+      - title: The ideal gas
+        page: ideal-gas
+      - title: "Named processes: isochoric, isobaric, isothermal, adiabatic and polytropic"
+        page: named-processes
       - title: Work and heat
       - title: The first law of thermodynamics
-      - title: "Named processes: isothermal, adiabatic, isochoric and isobaric"
       - title: Response functions
       - title: Heat engines
       - title: The Clausius theorem

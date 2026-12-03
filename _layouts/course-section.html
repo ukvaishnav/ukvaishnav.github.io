@@ -13,12 +13,31 @@ layout: default
   `page:` is `dofs` in a course page that uses `layout: course-notes`.
   Chapter and section numbers, previous/next links and the link back to
   the course are all worked out from that course's `chapters:` list.
+
+  A side page that is not a section (for example, notes on how a demo
+  works) names the section it belongs to instead:
+    ---
+    title: "How the hard-disk demo works"
+    layout: course-section
+    parent: equipartition
+    ---
+  It gets no number and no previous/next links, only links back to the
+  course and to the parent section.
 {%- endcomment -%}
 
 {%- if page.slug -%}
   {%- assign slug = page.slug -%}
 {%- else -%}
   {%- assign slug = page.name | split: "." | first -%}
+{%- endif -%}
+
+{%- if page.parent -%}
+  {%- assign lookup = page.parent -%}
+  {%- include find-page.html slug=page.parent -%}
+  {%- assign parent_page = found_page -%}
+{%- else -%}
+  {%- assign lookup = slug -%}
+  {%- assign parent_page = nil -%}
 {%- endif -%}
 
 {%- assign all_docs = site.pages | concat: site.documents -%}
@@ -30,7 +49,7 @@ layout: default
 {%- for c in courses -%}
   {%- for ch in c.chapters -%}
     {%- for s in ch.sections -%}
-      {%- if s.page == slug -%}{%- assign course = c -%}{%- endif -%}
+      {%- if s.page == lookup -%}{%- assign course = c -%}{%- endif -%}
     {%- endfor -%}
   {%- endfor -%}
 {%- endfor -%}
@@ -39,7 +58,7 @@ layout: default
 {%- assign found = false -%}
 {%- assign prev = nil -%}
 {%- assign next = nil -%}
-{%- if course -%}
+{%- if course and parent_page == nil -%}
   {%- for ch in course.chapters -%}
     {%- assign ch_num = forloop.index -%}
     {%- for s in ch.sections -%}
@@ -65,11 +84,17 @@ layout: default
   {%- if course %}
   <nav class="section-crumb" aria-label="Course">
     <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
+    {%- if parent_page %}
+    <span class="crumb-sep">/</span>
+    <a class="crumb-parent" href="{{ parent_page.url | relative_url }}">{{ parent_page.title }}</a>
+    {%- endif %}
   </nav>
   {%- endif %}
 
   <header class="section-header">
-    {%- if found %}
+    {%- if parent_page %}
+    <p class="section-kicker">{{ page.kicker | default: "Behind the demo" }}</p>
+    {%- elsif found %}
     <p class="section-kicker">Chapter {{ chapter_num }} · {{ chapter.title }}</p>
     {%- endif %}
     <h1>{% if found %}<span class="section-num">{{ chapter_num }}.{{ section_num }}</span> {% endif %}{{ page.title }}</h1>
@@ -82,7 +107,15 @@ layout: default
     {{ content }}
   </div>
 
-  {%- if course %}
+  {%- if parent_page %}
+  <nav class="section-pager section-pager-back" aria-label="Back">
+    <div class="pager-prev">
+      <a href="{{ parent_page.url | relative_url }}">
+        <span class="pager-label">← Back to</span>{{ parent_page.title }}
+      </a>
+    </div>
+  </nav>
+  {%- elsif course %}
   <nav class="section-pager" aria-label="Sections">
     <div class="pager-prev">
       {%- if prev %}
@@ -103,6 +136,9 @@ layout: default
     </div>
   </nav>
 
+  {%- endif %}
+
+  {%- if course %}
   {%- assign feedback = course.feedback_form | default: site.feedback_form -%}
   {%- if feedback %}
   <p class="section-feedback">

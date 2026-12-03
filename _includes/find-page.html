@@ -1,0 +1,18 @@
+{%- comment -%}
+  Finds the page or collection document whose file name (without extension)
+  is include.slug, and stores it in the variable `found_page`.
+
+  Usage:
+    {% include find-page.html slug="demo-hard-disks" %}
+    <a href="{{ found_page.url | relative_url }}">{{ found_page.title }}</a>
+{%- endcomment -%}
+{%- assign found_page = nil -%}
+{%- assign fp_all = site.pages | concat: site.documents -%}
+{%- for fp in fp_all -%}
+  {%- if fp.slug -%}
+    {%- assign fp_slug = fp.slug -%}
+  {%- else -%}
+    {%- assign fp_slug = fp.name | split: "." | first -%}
+  {%- endif -%}
+  {%- if fp_slug == include.slug -%}{%- assign found_page = fp -%}{%- break -%}{%- endif -%}
+{%- endfor -%}

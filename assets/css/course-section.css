@@ -15,7 +15,8 @@
   font-size: 0.9rem;
   margin-bottom: 2rem;
 }
-.section-crumb a::before { content: "← "; }
+.section-crumb a:first-child::before { content: "← "; }
+.section-crumb .crumb-sep { margin: 0 .4em; color: var(--muted); }
 
 .section-kicker {
   margin: 0 0 0.35rem;
@@ -122,4 +123,66 @@
 @media (max-width: 600px) {
   .section-pager { grid-template-columns: 1fr 1fr; }
   .pager-contents { grid-column: 1 / -1; order: 3; }
+}
+
+/* Interactive demos ------------------------------------------------------ */
+
+.demo {
+  margin: 2rem 0;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.9rem;
+}
+.demo canvas { display: block; width: 100%; }
+.demo-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.25rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.demo-controls label { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--muted); }
+.demo-controls input[type=range] { width: 7rem; accent-color: var(--accent); }
+.demo-controls output { min-width: 2.2em; color: inherit; font-variant-numeric: tabular-nums; }
+.demo-controls select { font: inherit; }
+.demo button {
+  font: inherit;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+.demo button:hover { background: var(--accent); color: #fff; }
+.demo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+.demo-grid > div > * + * { margin-top: 0.75rem; }
+.demo-legend { margin: 0.25rem 0 0; color: var(--muted); line-height: 1.5; }
+.demo-legend .sw {
+  display: inline-block;
+  width: 1.4em;
+  height: 0;
+  margin-right: 0.3em;
+  vertical-align: middle;
+  border-top: 2px solid;
+}
+.demo-legend .sw.dash { border-top-style: dashed; }
+.demo-legend .sw.dot { border-top-style: dotted; }
+.demo-legend .a { color: var(--accent); }
+.demo-legend .b { color: #c2410c; }
+.demo-readout {
+  margin: 1rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 700px) {
+  .demo-grid { grid-template-columns: minmax(0, 1fr); }
 }
