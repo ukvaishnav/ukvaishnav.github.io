@@ -88,7 +88,7 @@ For identical classical particles, dividing by $N!$ gives the **corrected Boltzm
 3. Two levels, $\varepsilon_1$ with $g_1 = 2$ and $\varepsilon_2$ with $g_2 = 1$, contain two particles in total. Find $\Omega$ for each distribution $(n_1, n_2)$ for bosons, fermions and classical particles.
 4. Why is it meaningless, for identical bosons, to ask "which particle is in the ground state"?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Classical: $3^3 = 27$. Bosons: $\binom53 = 10$: (3,0,0)$\times3$, (2,1,0)$\times6$, (1,1,1). Fermions: $\binom33 = 1$.

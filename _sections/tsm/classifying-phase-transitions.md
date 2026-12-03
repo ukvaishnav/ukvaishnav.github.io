@@ -118,7 +118,7 @@ They play the role of the Clausius–Clapeyron equation, with the jumps in the r
 2. Use the two Ehrenfest equations to show that, at a second-order transition, $\Delta c_P = Tv\,\dfrac{(\Delta\alpha)^2}{\Delta\kappa_T}$.
 3. Why can't two phases coexist at a second-order transition, as water and steam do at a first-order one?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. (a) First derivatives: entropy and volume jump. (b) and (c) Second derivatives: the heat capacity, expansion coefficient and compressibility (or, for the magnet, the susceptibility).

@@ -188,7 +188,7 @@ The potential energy contributes $\langle mgz\rangle = k_BT$ per molecule, more 
 5. Calculate the thermal wavelength of a helium atom at 300 K and at 4 K. For liquid helium ($n \approx 2 \times 10^{28}$ m$^{-3}$) at 4 K, is the classical description valid?
 6. The atmosphere contains N$_2$ (mass 28 u) and O$_2$ (32 u). Assuming an isothermal atmosphere at 280 K, by what factor does the ratio $n_{\text{O}_2}/n_{\text{N}_2}$ change between sea level and 10 km?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The joint density factorises; integrate over $\mathbf r$, $p_y$ and $p_z$.

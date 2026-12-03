@@ -147,7 +147,7 @@ In the microcanonical ensemble we had to count states with a fixed total energy,
 4. In the derivation, we neglected the second-order term $-E_s^2/(2T^2C_R)$ in the exponent, divided by $k_B$. Estimate it for a system with $E_s \sim 10^{-20}$ J in contact with a reservoir of 1 kg of water at 300 K ($C_R \approx 4200$ J/K).
 5. Show that at high temperature ($\beta \to 0$) all microstates become equally likely, and at low temperature ($\beta \to \infty$) only the ground state(s) are occupied.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $Z = 1 + e^{-1} + e^{-2} = 1.503$; the probabilities are $0.665$, $0.245$, $0.090$.

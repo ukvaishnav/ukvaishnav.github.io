@@ -197,7 +197,7 @@ We will get the same answer once more from the canonical ensemble, by calculatin
 4. A particle moves in the three-dimensional potential $V = \lambda r^n$ with $\lambda, n > 0$. Find $\langle V \rangle$ and $\langle H \rangle$.
 5. For the Hamiltonian in the example with $\alpha = 2$, show that $\langle q\,p \rangle = 0$ and $\langle q^2 \rangle = k_BT/k$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $U = \tfrac{f}{2}RT$ per mole, with $R = N_Ak_B$: (a) $f = 3$, $U = \tfrac{3}{2}RT$; (b) $f = 5$, $U = \tfrac{5}{2}RT$; (c) $f = 7$, $U = \tfrac{7}{2}RT$; (d) $f = 12$, $U = 6RT$.

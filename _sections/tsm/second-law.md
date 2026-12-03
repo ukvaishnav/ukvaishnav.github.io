@@ -59,7 +59,7 @@ In the next section we turn the second law into a quantitative statement, throug
 2. An inventor claims an engine that takes 1000 J from a reservoir at 400 K, rejects 500 J at 300 K and does 500 J of work per cycle. Is this possible? (Use Carnot's theorem from the previous section.)
 3. Give two everyday examples of spontaneous processes, and say what would be needed to reverse each one.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $300 + 100 = 400$ J. It violates neither statement: heat flows from cold to hot, but only because work is done.

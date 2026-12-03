@@ -147,7 +147,7 @@ This equation is the starting point for the mathematical structure of thermodyna
 4. One mole of a monatomic ideal gas is taken from (300 K, 10 L) to (600 K, 20 L). Find $\Delta S$.
 5. Use Clausius's theorem to show that a refrigerator working between $T_C$ and $T_H$ needs work $W \ge Q_C(T_H/T_C - 1)$ to remove heat $Q_C$ from the cold reservoir.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\Delta S = mL/T = 2.26\times10^6/373 \approx 6.06\times10^3$ J K$^{-1}$.

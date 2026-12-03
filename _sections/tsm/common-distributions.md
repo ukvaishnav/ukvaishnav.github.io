@@ -254,7 +254,7 @@ A simple way to produce it: a lamp at height $\gamma$ above a long wall spins an
 8. If $\theta$ is uniform on $(-\pi/2, \pi/2)$, show that $x = \tan\theta$ has the Lorentzian distribution $p(x) = \dfrac{1}{\pi(1+x^2)}$.
 9. A measurement has Gaussian errors. How often should a result lie more than $3\sigma$ from the true value? In a set of 1000 measurements, about how many would you expect to?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\langle n \rangle = \sum_{n\ge1} \dfrac{\lambda^n e^{-\lambda}}{(n-1)!} = \lambda$. Similarly $\langle n(n-1) \rangle = \lambda^2$, so $\langle n^2 \rangle = \lambda^2 + \lambda$ and $\sigma^2 = \lambda$.

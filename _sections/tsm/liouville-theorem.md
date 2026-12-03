@@ -120,7 +120,7 @@ This is the **postulate of equal a priori probabilities**. Liouville's theorem d
 3. A free particle moves in one dimension, $H = p^2/2m$. An ensemble starts uniformly distributed in the square $0 \le q \le a$, $0 \le p \le b$. Describe its shape at time $t$ and check that its area is unchanged.
 4. For a damped oscillator, $\dot q = p/m$, $\dot p = -m\omega^2 q - \gamma p$. Calculate the divergence of the phase-space flow, and explain why Liouville's theorem does not apply.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The ellipse $p^2/2mE + q^2/(2E/m\omega^2) = 1$ has semi-axes $\sqrt{2mE}$ and $\sqrt{2E/m\omega^2}$, so its area is $\pi\cdot 2E/\omega$. The shell has area $2\pi\Delta E/\omega = h\,\Delta E/\hbar\omega$. (So, counting one state per area $h$, a shell of width $\hbar\omega$ holds exactly one state, as in quantum mechanics.)

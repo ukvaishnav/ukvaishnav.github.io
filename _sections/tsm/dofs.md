@@ -170,7 +170,7 @@ Find the number of degrees of freedom in the sense of classical mechanics and in
 7. Ammonia, NH$_3$, is a non-linear molecule of four atoms. Find $f_T$, $f_R$ and $f_V$, and the total $f$ with and without vibrations.
 8. In the worked problem above, how many degrees of freedom would there be if the potential were $\tfrac{1}{2}k(q_1 - q_2)^2 + \tfrac{1}{2}k(q_2 - q_3)^2$ instead?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Classical 3; statistical 3 (the three momenta).

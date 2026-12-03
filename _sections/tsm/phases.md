@@ -77,7 +77,7 @@ In the next sections we see how the slope of a coexistence curve is related to m
 2. Use the coexistence condition $\mu_1 = \mu_2$ to argue that, at a triple point, the temperature and pressure are completely fixed.
 3. At the triple point of water, can you change the temperature slightly while keeping all three phases present? Can you on the boiling curve?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Coexisting liquid and vapour at atmospheric pressure must have $T = T_{\text{coex}}(1\text{ atm}) = 100$ °C. The extra heat turns more liquid into vapour (latent heat) instead of raising the temperature.

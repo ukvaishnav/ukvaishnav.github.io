@@ -101,7 +101,7 @@ Phonons and photons both follow a $T^3$ law, but the photon heat capacity is sma
 3. Find $T_c$ for a gas of bosons with dispersion $\varepsilon = c\hbar k$ (but conserved number) in a 3D box, in terms of $n$ and $c$.
 4. Estimate the number of thermal photons in your room, and compare it with the number of air molecules.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $U = \int\varepsilon g\bar n\,d\varepsilon = 3k_BT(k_BT/\hbar\omega)^3g_4(z)$. Below $T_c$, $z = 1$: $U = 3\zeta(4)/\zeta(3)\,Nk_BT(T/T_c)^3$ and $C = 12\frac{\zeta(4)}{\zeta(3)}Nk_B(T/T_c)^3 = 10.8\,Nk_B$ at $T_c$. Just above $T_c$, $C = Nk_B[12g_4/g_3 - 9g_3/g_2]$, which at $z = 1$ is $Nk_B[10.8 - 9\zeta(3)/\zeta(2)] = 4.2\,Nk_B$. In a trap $g_2(1) = \zeta(2)$ is finite, so the second term does not vanish and $C$ jumps by $6.6\,Nk_B$.

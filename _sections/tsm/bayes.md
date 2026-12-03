@@ -114,7 +114,7 @@ $$
 2. In the COVID problem, what is the probability that a person showing no symptoms is in fact infected?
 3. Box 1 holds 2 white and 3 black balls; box 2 holds 4 white and 1 black. A box is chosen at random and a ball drawn from it is white. What is the probability that it came from box 2?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $P(+) = 0.001 \times 0.99 + 0.999 \times 0.02 \approx 0.02097$, so $P(\text{disease} \mid +) = 0.00099/0.02097 \approx 4.7\%$. Most positive results are false alarms, because the disease is rare.

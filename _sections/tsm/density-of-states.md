@@ -134,7 +134,7 @@ which is the classical ideal-gas fugacity found in the grand canonical ensemble 
 4. Show that $PV = \frac23U$ for any ideal gas in 3D with $\varepsilon = p^2/2m$, by integrating $\ln\mathcal Q$ by parts.
 5. Estimate how many single-particle states of a helium atom in a 1 cm$^3$ box lie below $k_BT$ at $T = 1$ K, and compare with the number of atoms in a gas at 1 atm.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The number of states with $\lvert\mathbf k\rvert < k$ is $g_s\frac{A}{(2\pi)^2}\pi k^2 = g_sAk^2/4\pi$. With $k^2 = 2m\varepsilon/\hbar^2$ this is $g_sAm\varepsilon/2\pi\hbar^2$; differentiate.

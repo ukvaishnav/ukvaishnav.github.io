@@ -262,7 +262,7 @@ $$
 6. Use the Gaussian approximation to estimate $P(x_{100} = 0)$ for an unbiased walk, and compare with the exact value $\binom{100}{50}/2^{100} \approx 0.0796$.
 7. Two unbiased walkers start at the same point and move independently. Show that their separation changes by $-2$, $0$ or $+2$ at each step, and find the variance of the separation after $n$ steps.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\langle x \rangle = 0.4 \times 100 = 40$, $\sigma = \sqrt{4 \times 0.7 \times 0.3 \times 100} = \sqrt{84} \approx 9.2$. The mean exceeds $3\sigma$ when $0.4n > 3\sqrt{0.84n}$, i.e. $n > 9 \times 0.84/0.16 = 47.25$, so from $n = 48$.

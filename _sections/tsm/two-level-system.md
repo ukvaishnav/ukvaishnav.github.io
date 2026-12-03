@@ -124,7 +124,7 @@ A **population inversion**, with more atoms in an upper level than a lower one, 
 6. A system of $N$ spins with energies $\pm\mu B$ (instead of $0$ and $\varepsilon$) has total energy $E$. Show that $E = -N\mu B\tanh(\mu B/k_BT)$ and that the magnetisation is $M = N\mu\tanh(\mu B/k_BT)$.
 7. Two two-level systems, one at $T = -100$ K and one at $T = +100$ K, are brought into contact. Which way does energy flow?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Write $n = xN$, $N - n = (1-x)N$. Then $n\ln n = xN(\ln x + \ln N)$ and $(N-n)\ln(N-n) = (1-x)N(\ln(1-x) + \ln N)$. The $N\ln N$ terms cancel, leaving $-N[x\ln x + (1-x)\ln(1-x)]$.

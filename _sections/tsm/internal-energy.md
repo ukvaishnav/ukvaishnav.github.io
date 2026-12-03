@@ -71,7 +71,7 @@ The next section shows that, in classical mechanics, the average of each of thes
 2. An ensemble of $10^4$ isolated boxes of gas is prepared, each with energy exactly $E_0$. What are the ensemble average of the energy and the spread about it? How would the answers change for an ensemble in which each box is in contact with a heat bath at temperature $T$?
 3. A single free particle bounces back and forth in a one-dimensional box, colliding elastically with the walls. Describe its trajectory in phase space. Does it visit every point with the same energy? Is it ergodic on the constant-energy surface?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The system is not in a steady state, so it is not in equilibrium (or it has not yet reached equilibrium).

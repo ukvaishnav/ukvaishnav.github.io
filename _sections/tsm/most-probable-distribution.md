@@ -93,7 +93,7 @@ The Lagrange multiplier for the energy constraint is the inverse temperature; th
 3. For the Maxwell–Boltzmann case, show that at the maximum $\ln\Omega = \alpha N + \beta E + N$. Use $S = k_B\ln\Omega$ and $(\partial S/\partial E)_N = 1/T$ to identify $\beta$, and $(\partial S/\partial N)_E = -\mu/T$ to identify $\alpha$. (The $\alpha$ and $\beta$ terms depend on $N$ and $E$ through the constraints, but their contributions vanish at the maximum.)
 4. Why does the derivation require all $n_i \gg 1$? Is that true for a gas at room temperature?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. For fermions, $e^{\alpha + \beta\varepsilon} + 1 > 1$. For bosons, $n_i/g_i > 0$ requires $e^{\alpha + \beta\varepsilon_i} > 1$, i.e. $\alpha + \beta\varepsilon_i > 0$ for every level, so $\mu$ must lie below the lowest level.

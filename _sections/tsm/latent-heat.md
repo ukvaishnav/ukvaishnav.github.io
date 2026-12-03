@@ -59,7 +59,7 @@ We will see later, through the Clausius–Clapeyron equation, how the latent hea
 2. 20 g of ice at 0 °C is dropped into 100 g of water at 50 °C in an insulated container. Find the final temperature.
 3. Steam at 100 °C causes much worse burns than the same mass of water at 100 °C. Explain why, with numbers.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $50 \times 1 \times 20 + 50 \times 80 = 1000 + 4000 = 5000$ cal.

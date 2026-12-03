@@ -68,7 +68,7 @@ Other systems may need more variables. A magnetic material, for instance, also n
 3. The density of air at $27\,^\circ$C and atmospheric pressure is about $1.18\ \text{kg m}^{-3}$. Estimate the molar mass of air.
 4. Two identical vessels contain helium and nitrogen at the same temperature and pressure. Which contains more molecules? Which gas has the larger internal energy?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $V = RT/P = (8.314)(273.15)/(1.013\times10^5) \approx 2.24 \times 10^{-2}\ \text{m}^3$, that is, 22.4 litres.

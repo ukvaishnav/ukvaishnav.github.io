@@ -76,7 +76,7 @@ This chapter deals with the microcanonical ensemble. It is the most fundamental 
 3. Explain why a single harmonic oscillator is not ergodic in its full phase space, but is ergodic on its constant-energy ellipse.
 4. Which ensemble best describes (a) a sealed thermos flask of coffee, (b) a cup of coffee on a table, (c) a small region inside the coffee?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. 0 heads: TTT, $\Omega = 1$. 1 head: HTT, THT, TTH, $\Omega = 3$. 2 heads: HHT, HTH, THH, $\Omega = 3$. 3 heads: HHH, $\Omega = 1$.

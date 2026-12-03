@@ -205,7 +205,7 @@ These three counts lead to the Maxwell–Boltzmann, Bose–Einstein and Fermi–
 8. Use Stirling's approximation (with the $\tfrac12 \ln 2\pi N$ term) to show that $\ln \binom{N}{N/2} \approx N\ln 2 - \tfrac{1}{2}\ln(\pi N/2)$. Check it for $N = 100$, where $\binom{100}{50} \approx 1.009 \times 10^{29}$.
 9. Derive $\ln \binom{N}{xN} \approx -N[x\ln x + (1-x)\ln(1-x)]$ from $\ln N! \approx N\ln N - N$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Each handshake is an unordered pair: $\binom{10}{2} = 45$.

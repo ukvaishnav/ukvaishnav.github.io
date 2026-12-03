@@ -149,7 +149,7 @@ At low temperature ($\varepsilon \gg k_BT$), $Z \approx 1 + e^{-\beta\varepsilon
 3. Find the average energy for problem 5 exactly, and its first correction for small $\beta\varepsilon$.
 4. Show that for the zipper, $\langle n\rangle = \dfrac{1}{e^{\beta\varepsilon} - 1} - \dfrac{N+1}{e^{(N+1)\beta\varepsilon} - 1}$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. At high temperature all 4 states are equally likely: $\langle E\rangle = (3 + 4 + 5 + 6)\varepsilon/4 = 4.5\varepsilon$. At $T = 0$: the ground state, $3\varepsilon$.

@@ -160,7 +160,7 @@ answer **(c)**. For an ideal gas, $\alpha = 1/T$ and $\kappa_T = 1/P$, giving $C
 3. For a van der Waals gas, $\left(P + \dfrac{an^2}{V^2}\right)(V - nb) = nRT$. Use exercise 2 to find $(\partial U/\partial V)_T$.
 4. For water at 4 °C, $\alpha = 0$. What is $C_P - C_V$ there?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. See the worked examples for $F$ and $G$. For $U$ (top side, $X = S$, $Y = V$): $A = P$ (minus) and $B = T$, so $(\partial P/\partial S)_V = -(\partial T/\partial V)_S$. For $H$ (left side, $X = S$, $Y = P$): $A = V$ and $B = T$, so $(\partial V/\partial S)_P = (\partial T/\partial P)_S$.

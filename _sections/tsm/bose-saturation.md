@@ -131,7 +131,7 @@ In the quantum-statistics demo in the section on [the Bose–Einstein and Fermi�
 4. Calculate $T_c$ for an ideal gas of $^{87}$Rb atoms at a density of $10^{20}$ m$^{-3}$.
 5. Find the condition on $d$ and $s$ for Bose–Einstein condensation of particles with $\varepsilon \propto k^s$ in a $d$-dimensional box.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Expand $1/(z^{-1}e^x - 1) = \sum_{k\ge1}z^ke^{-kx}$; then $\int_0^\infty x^{\nu-1}e^{-kx}dx = \Gamma(\nu)/k^\nu$. Differentiating the series term by term, $z\,dg_\nu/dz = \sum z^k/k^{\nu-1}$.

@@ -144,7 +144,7 @@ This is a remarkably simple relation, true for any system. Its simplicity is dec
 3. Show that $\omega = y\,dx - x\,dy$ is not exact. Show that $\omega/(x^2 + y^2)$ is exact, and find the function it is the differential of. (Hint: a combination $A\,dx + B\,dy$ is exact when $\partial A/\partial y = \partial B/\partial x$; and $x\,dy - y\,dx = x^2\,d(y/x)$.)
 4. The entropy of an ideal monatomic gas has the form $S = Nk_B\ln\left[\dfrac{V}{N}\left(\dfrac{U}{N}\right)^{3/2}\right] + \text{constant}\times N$. Use the entropy representation to find $U(T)$ and the equation of state.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $(\partial P/\partial V)_T = -nRT/V^2$, $(\partial V/\partial T)_P = nR/P$, $(\partial T/\partial P)_V = V/nR$. The product is $-nRT/(PV) = -1$.

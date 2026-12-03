@@ -148,7 +148,7 @@ A Gaussian is therefore completely specified by just its mean and its variance. 
 4. For the Gaussian velocity distribution, find $\langle \lvert v\rvert \rangle$.
 5. Check the value 15 for the sixth moment by computing $\langle v^6 \rangle$ with the gamma function.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\langle x \rangle = 21/6 = 3.5$; $\langle x^2 \rangle = 91/6 \approx 15.17$; $\sigma_x^2 = 91/6 - 49/4 = 35/12$, $\sigma_x \approx 1.71$.

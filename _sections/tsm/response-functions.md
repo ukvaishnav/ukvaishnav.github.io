@@ -132,7 +132,7 @@ Hydrogen, H$_2$, is diatomic: $f = 5$ and $\gamma = 7/5 = 1.4$. Helium is monato
 3. For a polytropic process with $k = 1.2$, is $\alpha$ positive or negative? What does this mean physically?
 4. Show that $B_S/B_T = \gamma$ for an ideal gas, where $B_S$ and $B_T$ are the adiabatic and isothermal bulk moduli.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $V = nRT/P$ gives $(\partial V/\partial T)_P = nR/P = V/T$ and $(\partial V/\partial P)_T = -nRT/P^2 = -V/P$. At 300 K and 1 atm: $\alpha \approx 3.3\times10^{-3}\ \text{K}^{-1}$, $\kappa_T \approx 9.9\times10^{-6}\ \text{Pa}^{-1}$.

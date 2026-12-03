@@ -137,7 +137,7 @@ Why $\mu = 0$? The number of quanta is not conserved: heating the solid creates 
 5. Diamond has $\Theta_E \approx 1300$ K. Estimate its molar heat capacity at 300 K, as a fraction of $3R$.
 6. Show that the entropy of the Einstein solid can be written $S = Nk_B\left[(1 + \langle n\rangle)\ln(1 + \langle n\rangle) - \langle n\rangle\ln\langle n\rangle\right]$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. (3,0,0), (0,3,0), (0,0,3); (2,1,0), (2,0,1), (1,2,0), (0,2,1), (1,0,2), (0,1,2); (1,1,1). That is 3 + 6 + 1 = 10.

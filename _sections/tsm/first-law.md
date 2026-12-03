@@ -262,7 +262,7 @@ answer **(c)**.
 5. Show that the work done by an ideal gas in an adiabatic process equals $-nC_V\Delta T$, directly from the first law.
 6. An ideal gas expands isobarically and does 400 J of work. If the gas is diatomic (rigid molecules), how much heat did it absorb, and by how much did its internal energy change?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $W_{\text{net}} = Q_{\text{net}} = 500 - 300 = 200$ J; $\Delta U = 0$.

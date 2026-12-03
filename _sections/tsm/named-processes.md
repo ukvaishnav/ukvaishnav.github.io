@@ -104,7 +104,7 @@ The last case follows by taking the $x$-th root: $P^{1/x}V = \text{constant}$, a
 4. On a single $P$–$V$ diagram, sketch the isobar, isochore, isotherm and adiabat through a given state $(P_0, V_0)$. Which of the curves through that point is steepest?
 5. For a polytropic process with exponent $x$, find the slope $dP/dV$ at $(P_0, V_0)$. Check that your result reproduces the four named processes.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Isothermal: $P$ doubles. Adiabatic, monatomic: $P$ increases by $2^{5/3} \approx 3.17$.

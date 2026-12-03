@@ -137,7 +137,7 @@ not the $\tfrac72Nk_B$ that classical equipartition predicts. This discrepancy, 
 5. Find the rotational partition function of a molecule with $T = \Theta_r$ by summing the first few terms, and compare with $T/\Theta_r + \tfrac13$.
 6. Explain why the heat capacity of a diatomic gas in the figure rises slightly above $\tfrac52$ before settling there. (Hint: compare the two-level Schottky peak.)
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\coth(x/2) = (e^x + 1)/(e^x - 1) = 1 + 2/(e^x - 1)$.

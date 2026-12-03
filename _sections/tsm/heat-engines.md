@@ -129,7 +129,7 @@ Compare a Carnot engine working between the highest and lowest temperatures reac
 3. To improve the efficiency of a Carnot engine, is it better to raise $T_H$ by 10 K or to lower $T_C$ by 10 K?
 4. A car engine burns fuel at about 2000 K and exhausts at about 400 K. What is the largest efficiency it could have? (Real car engines reach about 25–35%.)
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Stage 3: $W_3 = 0$, $Q_3 = \tfrac{5}{2}\times 3V_0(P_0 - 4P_0) = -\tfrac{45}{2}P_0V_0$. Stage 4: $W_4 = P_0(V_0 - 3V_0) = -2P_0V_0$, $\Delta U_4 = \tfrac{5}{2}P_0(-2V_0) = -5P_0V_0$, so $Q_4 = -7P_0V_0$. Total: $\tfrac{15}{2} + 28 - \tfrac{45}{2} - 7 = 6$, equal to $W/P_0V_0$.

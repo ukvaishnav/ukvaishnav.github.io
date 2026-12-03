@@ -120,7 +120,7 @@ which is $T$ times the entropy per excited particle found above: a particle that
 4. For $^{87}$Rb atoms at $n = 10^{20}$ m$^{-3}$, find the fraction of atoms in the condensate at $T = 200$ nK.
 5. Show that along the boundary of the condensed region, $Pv^{5/3}$ is a constant, and find it.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $U = \frac32k_BTV\zeta(\frac52)/\lambda_T^3$ and $V/\lambda_T^3 = (N/\zeta(\frac32))(T/T_c)^{3/2}$. Then $C_V = \frac52U/T = \frac{15}{4}\frac{\zeta(5/2)}{\zeta(3/2)}Nk_B(T/T_c)^{3/2}$, and $S = \frac53U/T$.

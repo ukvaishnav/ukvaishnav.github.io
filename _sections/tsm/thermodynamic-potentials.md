@@ -144,7 +144,7 @@ It shows that the three intensive variables $T$, $P$ and $\mu$ are not independe
 3. Show that the heat absorbed by a system at constant volume is $\Delta U$, and at constant pressure is $\Delta H$. Hence show that $C_V = (\partial U/\partial T)_V$ and $C_P = (\partial H/\partial T)_P$.
 4. For one mole of ideal gas, $G(T, P) = G_0(T) + RT\ln(P/P_0)$. Find $V$ and $\mu$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $dF = dU - T\,dS - S\,dT = -S\,dT - P\,dV + \mu\,dN$; $dH = dU + P\,dV + V\,dP = T\,dS + V\,dP + \mu\,dN$; $dG = dF + P\,dV + V\,dP = -S\,dT + V\,dP + \mu\,dN$.

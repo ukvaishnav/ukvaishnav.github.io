@@ -145,7 +145,7 @@ Compare the Fermi–Dirac occupancy of a single state, $1/(e^{\beta(\varepsilon 
 3. A site can hold any number of non-interacting bosons in a single level of energy $\varepsilon$. Show that $\mathcal Q_1 = 1/(1 - ze^{-\beta\varepsilon})$ and find $\langle N\rangle$. What condition must $\mu$ satisfy?
 4. In problem 4, what happens to $\langle N\rangle$ as $T \to 0$ (at fixed $\mu = -1$ eV)?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\langle E\rangle = -\varepsilon\theta$.

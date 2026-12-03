@@ -162,7 +162,7 @@ The effective moment involves $\sqrt{J(J+1)}$, the magnitude of the quantum angu
 5. Expand $\coth x \approx 1/x + x/3$ to show that $B_J(x) \approx \dfrac{J+1}{3J}x$ for small $x$.
 6. For Gd$^{3+}$ ($J = \tfrac72$, $g = 2$), find the effective moment in units of $\mu_B$, and the saturation moment.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $S = k_B\ln Z + U/T$ with $\ln Z = N\ln(2\cosh x)$ and $U/T = -N\mu B\tanh x/T = -Nk_Bx\tanh x$. As $T \to \infty$, $x \to 0$ and $S \to Nk_B\ln 2$; as $T \to 0$, $\ln(2\cosh x) \approx x$ and $x\tanh x \approx x$, so $S \to 0$.

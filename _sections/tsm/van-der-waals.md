@@ -145,7 +145,7 @@ Two useful consequences:
 3. Define reduced variables $\tilde P = P/P_c$, $\tilde v = v/v_c$, $\tilde T = T/T_c$. Show that the van der Waals equation becomes $\left(\tilde P + \dfrac{3}{\tilde v^2}\right)(3\tilde v - 1) = 8\tilde T$, which contains no constants specific to the gas. (This is the *law of corresponding states*.)
 4. Find $Z = Pv/RT$ for a van der Waals gas to first order in $1/v$, and show that the gas behaves ideally ($Z \approx 1$) at the *Boyle temperature* $T_B = a/Rb$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Drop $b$ compared with $v$ and $a/v^2$ compared with $P \approx RT/v$.

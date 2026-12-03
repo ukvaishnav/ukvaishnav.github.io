@@ -174,7 +174,7 @@ These are the subjects of the next two chapters.
 4. Show that the fermion occupation is symmetric about $\mu$: $\bar n(\mu + \delta) = 1 - \bar n(\mu - \delta)$. Interpret $1 - \bar n$.
 5. Calculate $\lambda_T$ for electrons at 300 K, and for $^4$He atoms at 2 K.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\ln\mathcal Q_\varepsilon = -\ln(1 - e^{\beta\mu - \beta\varepsilon})$; differentiating with respect to $\beta\mu$ gives $e^{\beta(\mu-\varepsilon)}/(1 - e^{\beta(\mu - \varepsilon)}) = 1/(e^{\beta(\varepsilon - \mu)} - 1)$.

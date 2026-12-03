@@ -149,7 +149,7 @@ These values do not depend on $a$ or $b$, or on what the material is: Landau the
 3. Add a term $\tfrac{1}{6}c\,m^6$ with $c > 0$ and take $b < 0$. Sketch the free energy near the transition and explain why the transition becomes first order. (This is how Landau theory describes first-order transitions.)
 4. The measured exponents of three-dimensional magnets are roughly $\beta \approx 0.33$, $\gamma \approx 1.24$, $\delta \approx 4.8$. Do they satisfy the Widom relation?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Above $T_c$: a single parabola-like well at $m = 0$. At $T_c$: a flat-bottomed ($m^4$) well. Below $T_c$: a W with equal minima at $\pm m_0$. A positive $h$ tilts each curve, so the minimum at positive $m$ is the deeper one.

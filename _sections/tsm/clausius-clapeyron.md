@@ -104,7 +104,7 @@ The slope is negative: increasing the pressure *lowers* the melting point of ice
 2. The vapour pressure of a liquid doubles between 20 °C and 35 °C. Estimate its molar latent heat of vaporisation.
 3. Why does the derivation from the chemical potentials fail if the two phases have the same entropy and volume?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\dfrac{1}{T} = \dfrac{1}{373} - \dfrac{R}{L_m}\ln 0.7 = 0.002681 + 0.0000729$, so $T \approx 363$ K, about 90 °C.

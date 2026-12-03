@@ -173,7 +173,7 @@ For $s = 2$ this is equipartition, $\tfrac12k_BT$ per momentum component; for $s
 5. $N$ ultra-relativistic particles move in one dimension, $H = c\sum_j\lvert p_j\rvert$. Show that the momentum region is a cross-polytope (in two dimensions, a square standing on a corner) of volume $2^N(E/c)^N/N!$, and find $E/N$.
 6. A gas of particles with $\varepsilon = a\lvert\mathbf p\rvert^4$ is confined to two dimensions. What is its heat capacity per particle?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. In shells, $I = \int_0^\infty e^{-R^2}\,dC_dR^{d-1}\,dR = \tfrac{d}{2}C_d\,\Gamma(d/2) = C_d\,\Gamma(d/2 + 1)$. Setting this equal to $\pi^{d/2}$ gives the result.

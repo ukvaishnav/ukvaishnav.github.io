@@ -150,7 +150,7 @@ The electronic contribution equals the lattice one at $T^{\ast} = \sqrt{\gamma/A
 4. Find $\gamma$ for sodium ($T_F = 3.7 \times 10^4$ K) and the temperature at which the electronic heat capacity equals the lattice heat capacity, given $A = 12\pi^4R/5\theta_D^3$ with $\theta_D = 158$ K.
 5. A gas of fermions has $g(\varepsilon) = C\varepsilon^2$ (for example, ultra-relativistic particles). Find $\mu(T)$ to order $T^2$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The integrand is even, and $e^x/(e^x + 1)^2 = -\frac{d}{dx}\frac{1}{e^x + 1}$. So the integral is $2\int_0^\infty x^2\left(-\frac{d}{dx}\frac{1}{e^x+1}\right)dx = 2\left[-\frac{x^2}{e^x + 1}\right]_0^\infty + 4\int_0^\infty\frac{x\,dx}{e^x + 1} = 4\cdot\frac{\pi^2}{12} = \frac{\pi^2}{3}$.

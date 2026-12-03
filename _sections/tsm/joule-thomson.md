@@ -107,7 +107,7 @@ where the attraction parameter $a$ favours cooling and the molecular-size parame
 3. Using the van der Waals values for nitrogen, $a = 0.137$ Pa m$^6$ mol$^{-2}$ and $b = 3.9\times10^{-5}$ m$^3$ mol$^{-1}$, estimate its inversion temperature.
 4. Why must the apparatus be thermally insulated for the process to be isenthalpic?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. For an ideal gas, $U$ depends only on $T$ and $PV = nRT$, so $H$ depends only on $T$. Constant $H$ means constant $T$.

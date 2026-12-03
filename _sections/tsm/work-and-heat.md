@@ -255,7 +255,7 @@ The study of work, heat and their fluctuations in small systems is called **stoc
 6. Is $\text{đ}F = y\,dx + 2x\,dy$ an exact differential? What about $y\,dx + x\,dy$? (A combination $A\,dx + B\,dy$ is exact when $\partial A/\partial y = \partial B/\partial x$.)
 7. The specific heat capacity of water is about $4186\ \text{J kg}^{-1}\text{K}^{-1}$. Find its molar heat capacity, and the heat needed to warm 2 litres of water from 20 °C to 100 °C.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $P = RT/V$, so $W = \int_{V_1}^{V_2} RT\,dV/V = RT\ln(V_2/V_1)$.

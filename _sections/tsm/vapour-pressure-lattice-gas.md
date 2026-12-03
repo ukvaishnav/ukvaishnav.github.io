@@ -111,7 +111,7 @@ is called a **virial expansion**, and the coefficients $B_2, B_3, \dots$ are the
 4. Show that the entropy of the lattice gas per cell includes the mixing term $-k_B[x\ln x + (1-x)\ln(1-x)]$ with $x = nv_0$. Where else have we seen this expression?
 5. Expand the van der Waals equation $\left(P + \dfrac{aN^2}{V^2}\right)(V - Nb) = Nk_BT$ to find $B_2$ (per particle).
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\sqrt{2\pi m/\beta}\cdot\sqrt{2\pi/\beta m\omega^2} = 2\pi/\beta\omega$; dividing by $h = 2\pi\hbar$ gives $k_BT/\hbar\omega$.

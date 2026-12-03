@@ -105,7 +105,7 @@ At a temperature $T \ll T_F$, a particle can gain energy of order $k_BT$ from th
 5. Compare the degeneracy pressure of the electrons in sodium with the pressure of a classical gas of the same density at 300 K.
 6. Show that $\mu = (\partial U_0/\partial N)_V = \varepsilon_F$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\Sigma \propto k^3 \propto \varepsilon^{3/2}$, and $\Sigma(\varepsilon_F) = N$. Differentiate.

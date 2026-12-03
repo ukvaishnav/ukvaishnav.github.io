@@ -124,7 +124,7 @@ With $\hbar\omega/k_B = 4.8$ nK and $(6 \times 10^6)^{1/3} = 182$, $T_F \approx 
 4. Show that for the harmonic trap of example 7, $U_0 = \frac34N\varepsilon_F$.
 5. A gas of $^3$He atoms at $T = 0$ has the density of the liquid, $1.6 \times 10^{28}$ m$^{-3}$. Find its degeneracy pressure, treating it as an ideal gas.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $n = 1.8 \times 10^{29}$ m$^{-3}$, $\varepsilon_F = 11.7$ eV, $T_F = 1.36 \times 10^5$ K.

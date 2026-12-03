@@ -90,7 +90,7 @@ is the **covariance**: zero for independent variables, here $\tfrac{1}{2} - \tfr
 2. Show that if $P(y \mid x) = P(y)$ for all $x$ and $y$, then $\langle xy \rangle = \langle x \rangle\langle y \rangle$.
 3. A bag holds 3 red and 2 blue balls. Two are drawn without replacement. Find the probability that both are red, using the product rule.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $P(s = 8) = \sum_x P(x, s = 8)$: the pairs (2,6), (3,5), (4,4), (5,3), (6,2) give $5/36$. $P(x = 3 \mid s = 8) = P(x = 3, s = 8)/P(s = 8) = (1/36)/(5/36) = 1/5$.

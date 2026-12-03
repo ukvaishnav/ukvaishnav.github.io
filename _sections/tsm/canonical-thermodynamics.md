@@ -145,7 +145,7 @@ The demo computes $Z$, $U$, $C$ and $S$ for a few simple spectra, and shows how 
 4. Show that $S = -\partial F/\partial T$ gives the same result as $S = U/T + k_B\ln Z$.
 5. For $N$ classical harmonic oscillators in one dimension, $C_V = Nk_B$. Find the relative energy fluctuation $\sigma_E/U$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $Z = 1 + e^{-\beta\varepsilon}$, $U = \varepsilon/(e^{\beta\varepsilon} + 1)$, $F = -k_BT\ln(1 + e^{-\beta\varepsilon})$, $S = k_B\ln(1 + e^{-\beta\varepsilon}) + U/T$, $C_V = k_B(\beta\varepsilon)^2e^{\beta\varepsilon}/(e^{\beta\varepsilon}+1)^2$. As $T \to \infty$, $\beta \to 0$ and $S \to k_B\ln 2$; as $T \to 0$, both terms vanish.

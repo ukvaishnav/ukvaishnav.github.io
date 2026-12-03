@@ -106,7 +106,7 @@ The total susceptibility of the free-electron gas is therefore $\frac23\chi_{\te
 4. A 2D electron gas has constant density of states $g$. Show that its Pauli susceptibility at $T = 0$ is $\mu_B^2g$, and that this is exact at all temperatures in the degenerate regime (up to exponentially small terms).
 5. Estimate the temperature at which the Curie susceptibility of the conduction electrons in copper would equal their Pauli susceptibility.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $N_\pm = \frac12\Sigma(\mu \pm \mu_BB)$ with $\Sigma(\varepsilon) = N(\varepsilon/\varepsilon_F)^{3/2}$. Then $N_+ - N_- \approx \Sigma'(\varepsilon_F)\mu_BB = g(\varepsilon_F)\mu_BB = \frac{3N}{2\varepsilon_F}\mu_BB$.

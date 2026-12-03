@@ -149,7 +149,7 @@ The speed control sets how much simulated time passes per second of real time: a
 4. What happens to the work if the trap is *weakened* instead, from $k_1$ to $k_1/4$? Is the work positive or negative? (You can think about it before trying it: the demo only stiffens the trap.)
 5. Explain why the histogram for $N = 100$ beads per run is about ten times narrower than for $N = 1$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The energy $\langle U \rangle = k_BT$ is the same at the start and the end, so $\langle Q \rangle = -W_{\text{slow}}$: the work done on the bead is passed on to the water as heat, as in an isothermal compression of a gas.

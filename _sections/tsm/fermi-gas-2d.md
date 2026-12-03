@@ -94,15 +94,15 @@ a constant. So the **ideal Fermi and Bose gases in 2D have exactly the same heat
 2. For electrons in a GaAs heterostructure, $n = 3 \times 10^{15}$ m$^{-2}$ and the effective mass is $0.067\,m_e$. Find $\varepsilon_F$ and $T_F$. Is the gas degenerate at 4 K? At 300 K?
 3. Show that $\mu_{\text{FD}} - \mu_{\text{BE}} = \varepsilon_F$ at all temperatures in 2D.
 4. Show that $\frac{d^n}{dt^n}e^{-1/t} \to 0$ as $t \to 0^+$ for every $n$, so that $e^{-1/t}$ has the Taylor series $0 + 0\,t + 0\,t^2 + \cdots$.
-5. The energy of the 2D Fermi gas is $U_{\text{FD}} = g(k_BT)^2f_2(z_F)$ with $f_2(z) = -\mathrm{Li}_2(-z)$, and that of the Bose gas is $U_{\text{BE}} = g(k_BT)^2\mathrm{Li}_2(z_B)$, where $\mathrm{Li}_2(z) = \sum_{k\ge1}z^k/k^2$. Landen's identity states $\mathrm{Li}_2(-x) + \mathrm{Li}_2\!\left(\frac{x}{1 + x}\right) = -\frac12\ln^2(1 + x)$ for $x > 0$. Using $z_F = e^{T_F/T} - 1$ and $z_B = 1 - e^{-T_F/T}$, show that $U_{\text{FD}} - U_{\text{BE}} = \frac12N\varepsilon_F$.
+5. The energy of the 2D Fermi gas is $U_{\text{FD}} = g(k_BT)^2f_2(z_F)$ with $$f_2(z) = -\mathrm{Li}_2 (-z)$$, and that of the Bose gas is $$U_{\text{BE}} = g(k_BT)^2\mathrm{Li}_2(z_B)$$, where $$\mathrm{Li}_2(z) = \sum_{k\ge1}z^k/k^2$$. Landen's identity states $$\mathrm{Li}_2(-x) + \mathrm{Li}_2\!\left(\frac{x}{1 + x}\right) = -\frac12\ln^2(1 + x)$$ for $x > 0$. Using $$z_F = e^{T_F/T} - 1$$ and $$z_B = 1 - e^{-T_F/T}$$, show that $$U_{\text{FD}} - U_{\text{BE}} = \frac12N\varepsilon_F$$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. For $T \ll T_F$, $\ln(e^{T_F/T} - 1) \approx T_F/T$, so $\mu \to k_BT_F = \varepsilon_F$. $\mu = 0$ when $e^{T_F/T} = 2$: $T = T_F/\ln 2$.
 2. $\varepsilon_F = \pi\hbar^2n/m^{\ast} = 1.7 \times 10^{-21}$ J $= 10.7$ meV, $T_F = 124$ K. At 4 K it is highly degenerate; at 300 K, $T > T_F$ and it is nearly classical.
 3. $\mu_{\text{FD}} - \mu_{\text{BE}} = k_BT\ln\dfrac{e^{T_F/T} - 1}{1 - e^{-T_F/T}} = k_BT\ln e^{T_F/T} = k_BT_F$.
 4. Each derivative is $e^{-1/t}$ times a polynomial in $1/t$, and $e^{-1/t}$ goes to zero faster than any power of $1/t$ grows.
-5. With $x = e^{T_F/T} - 1$: $z_F = x$, $z_B = x/(1 + x)$, and $\ln(1 + x) = T_F/T$. Then $U_{\text{FD}} - U_{\text{BE}} = -g(k_BT)^2\left[\mathrm{Li}_2(-x) + \mathrm{Li}_2(x/(1+x))\right] = \frac12g(k_BT)^2(T_F/T)^2 = \frac12g(k_BT_F)^2 = \frac12N\varepsilon_F$.
+5. With $x = e^{T_F/T} - 1$: $z_F = x$, $z_B = x/(1 + x)$, and $\ln(1 + x) = T_F/T$. Then $U_{\text{FD}} - U_{\text{BE}} = -g(k_BT)^2\left[\mathrm{Li}_2(-x) + \mathrm{Li}_2(x/(1+x))\right] = \frac{1}{2}g(k_BT)^2(T_F/T)^2 = \frac12g(k_BT_F)^2 = \frac12N\varepsilon_F$.
 
 </details>

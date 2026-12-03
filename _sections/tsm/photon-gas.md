@@ -127,7 +127,7 @@ The demo plots Planck's law at any temperature from 300 K to 30 000 K, with the 
 4. Show that in a reversible adiabatic expansion of black-body radiation, $PV^{4/3}$ is constant.
 5. Compare the radiation pressure with the gas pressure at the centre of the Sun, where $T = 1.5 \times 10^7$ K, $\rho = 1.5 \times 10^5$ kg/m$^3$ and the mean mass per particle is about $0.6\,m_p$.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. For $u_\lambda \propto x^5/(e^x - 1)$ with $x = hc/\lambda k_BT$: $d/dx$ gives $5(e^x - 1) = xe^x$, i.e. $x = 5(1 - e^{-x})$, $x = 4.965$. For $u(\omega) \propto x^3/(e^x - 1)$: $x = 3(1 - e^{-x})$, $x = 2.821$.

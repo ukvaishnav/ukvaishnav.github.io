@@ -150,7 +150,7 @@ Finally, observe that density is the ratio of two extensive quantities, mass and
 4. For $N$ particles moving in two dimensions, what is the dimension of phase space? Of $\mu$-space? How many points are needed to specify the state in each?
 5. Explain in your own words why a single trajectory in phase space corresponds to $N$ trajectories in $\mu$-space.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Treat air as an ideal gas at $P \approx 1.0\times10^5$ Pa and $T \approx 300$ K. Then

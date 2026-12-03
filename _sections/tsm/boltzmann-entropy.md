@@ -171,7 +171,7 @@ The next three sections work through this recipe for three important systems.
 5. Two systems have $\Omega_1 = A E_1^{3N_1/2}$ and $\Omega_2 = B E_2^{3N_2/2}$, with $E_1 + E_2 = E_0$. Find the most probable $E_1$ and show that the energy per particle is the same in both.
 6. By how much does the entropy of 1 mol of gas change when it doubles its volume at constant temperature? By what factor does $\Omega$ change?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. The ellipse $H \le E$ has area $2\pi E/\omega$ (previous section), so $\Sigma = 2\pi E/h\omega = E/\hbar\omega$. Quantum states with $(n + \tfrac12)\hbar\omega \le E$ number about $E/\hbar\omega$ too: one state per area $h$.

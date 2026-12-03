@@ -102,7 +102,7 @@ The two contributions come from the two kinds of quantum gas in this course: the
 4. Find the low-temperature heat capacity of a two-dimensional crystal (a layer such as graphene, treating each mode as a sound wave) and of a one-dimensional chain.
 5. How many phonons are there in a crystal at low temperature, as a function of $T$? Compare with the number of photons in a cavity.
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $C_V = \int_0^{\omega_D}g(\omega)k_B\frac{x^2e^x}{(e^x-1)^2}d\omega$ with $x = \hbar\omega/k_BT$. With $g = 9N\omega^2/\omega_D^3$ and $\omega = xk_BT/\hbar$, this is the formula above.

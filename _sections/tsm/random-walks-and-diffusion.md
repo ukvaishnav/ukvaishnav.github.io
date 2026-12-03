@@ -243,7 +243,7 @@ An unbiased walker in one or two dimensions is certain to return to its starting
 7. A sugar molecule in water has $D \approx 5 \times 10^{-10}\ \text{m}^2/\text{s}$. Estimate the time it takes to diffuse across a cell of size $10\ \mu\text{m}$, and across a 10 cm glass of water.
 8. Using the Stokes–Einstein relation, find how the diffusion constant of a sphere changes if (a) its radius is doubled, (b) the temperature rises from 300 K to 330 K (ignore the change in viscosity).
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. Each 4-step path has probability $(1/4)^4 = 1/256$. Returning paths: one step in each direction, $4! = 24$; two in $\pm x$ only, $\binom42 = 6$; two in $\pm y$ only, 6. Total $36$, so $P = 36/256 = 9/64$.

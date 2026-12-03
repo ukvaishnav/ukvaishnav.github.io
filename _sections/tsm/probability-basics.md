@@ -138,7 +138,7 @@ $$
 3. A random variable has probability density $p(x) = Ce^{-x}$ for $x \geq 0$ (and zero for $x < 0$). Find $C$, and the probability that $x > 2$.
 4. Can a probability density be larger than 1? Can a probability?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. $\{HHH, HHT, HTH, THH, HTT, THT, TTH, TTT\}$; three outcomes have exactly two heads, so the probability is $3/8$.

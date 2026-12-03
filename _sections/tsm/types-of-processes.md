@@ -110,7 +110,7 @@ For a real gas, whose molecules attract one another, the temperature drops sligh
 3. After a free expansion from $V$ to $2V$, the gas is compressed quasi-statically and isothermally back to $V$. Find the work done on the gas and the heat that flows to the surroundings in the compression. Has everything returned to its original state?
 4. Why can't the gas in a free expansion be described by a point on a $P$–$V$ diagram while it is expanding?
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. (a) Yes, in the limit of slowness with no friction. (b) No: heat flows spontaneously only from hot to cold. (c) No: air resistance dissipates energy. (d) No: half the energy is dissipated, whatever the resistance. (e) Yes, approximately: the temperature difference driving the heat flow is infinitesimal.

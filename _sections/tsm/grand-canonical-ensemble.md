@@ -186,7 +186,7 @@ The lattice gas with exclusion is solved exactly in the section on vapour pressu
 4. Find the entropy of the classical ideal gas from $S = -(\partial\Phi/\partial T)_{V,\mu}$ and show that it is the Sackur–Tetrode result.
 5. Show that $\sigma_N^2/\langle N\rangle = nk_BT\kappa_T$, where $\kappa_T = -\frac1V(\partial V/\partial P)_T$ is the isothermal compressibility. Check it for the ideal gas. (Hint: use the Gibbs–Duhem relation $d\mu = v\,dP$ at constant $T$, with $v = V/N$.)
 
-<details>
+<details markdown="1">
 <summary>Answers</summary>
 
 1. With $x = \beta\mu$: $\partial_x\ln\mathcal Q = \langle N\rangle$, and $\partial_x\langle N\rangle = \langle N^2\rangle - \langle N\rangle^2$ (the same steps as for the canonical energy variance).
