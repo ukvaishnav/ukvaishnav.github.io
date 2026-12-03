@@ -22,27 +22,62 @@ chapters:
       - title: "Named processes: isochoric, isobaric, isothermal, adiabatic and polytropic"
         page: named-processes
       - title: Work and heat
-      - title: The first law of thermodynamics
+        page: work-and-heat
+      - title: Latent heat
+        page: latent-heat
+      - title: First law of thermodynamics
+        page: first-law
+      - title: "Types of processes: reversible, quasi-static and irreversible"
+        page: types-of-processes
       - title: Response functions
+        page: response-functions
       - title: Heat engines
-      - title: The Clausius theorem
-      - title: Entropy and the second law of thermodynamics
+        page: heat-engines
+      - title: The second law of thermodynamics
+        page: second-law
+      - title: "Clausius's theorem and entropy"
+        page: entropy
+      - title: The fundamental relation and the Euler relation
+        page: fundamental-relation
       - title: "Thermodynamic potentials: U, F, H and G"
+        page: thermodynamic-potentials
       - title: Maxwell relations and their applications
         page: maxwell-relations-and-applications
+      - title: The Joule–Thomson expansion
+        page: joule-thomson
+
+  - title: Phase equilibria and phase transitions
+    sections:
+      - title: Phases and phase diagrams
+        page: phases
       - title: Phase equilibrium and the Clausius–Clapeyron equation
+        page: clausius-clapeyron
+      - title: Classifying phase transitions
+        page: classifying-phase-transitions
+      - title: Real gases and the van der Waals equation
+        page: van-der-waals
+      - title: Landau theory of continuous phase transitions
+        page: landau-theory
 
   - title: Probability theory
     sections:
-      - title: Random variables as experimental outcomes
-      - title: Basic definitions
+      - title: Sample spaces, events and probability
+        page: probability-basics
+      - title: Mean, variance and moments
+        page: moments
       - title: Permutations and combinations
+        page: permutations-and-combinations
       - title: Joint, marginal and conditional probabilities
-      - title: Bayes' formula
+        page: joint-probability
+      - title: "Bayes' theorem"
+        page: bayes
       - title: Common distributions
+        page: common-distributions
       - title: The random walk
+        page: random-walk
+      - title: Random walks in two dimensions, with memory, and diffusion
+        page: random-walks-and-diffusion
       - title: The central limit theorem
-      - title: Worked examples
 
   - title: Kinetic theory of gases
     sections:
@@ -56,47 +91,79 @@ chapters:
 
   - title: The microcanonical ensemble
     sections:
-      - title: Liouville's theorem
-      - title: The microcanonical distribution
-      - title: Worked examples
+      - title: Microstates, macrostates and ensembles
+        page: ensembles
+      - title: Phase space and Liouville's theorem
+        page: liouville-theorem
+      - title: Counting microstates and Boltzmann's entropy
+        page: boltzmann-entropy
+      - title: "Example: the two-level system and negative temperature"
+        page: two-level-system
+      - title: "Example: the classical ideal gas and the Gibbs paradox"
+        page: ideal-gas-microcanonical
+      - title: "Example: the Einstein solid"
+        page: einstein-solid
 
   - title: The canonical ensemble
     sections:
-      - title: The Gibbs weight and the partition function
-      - title: The canonical distribution
-      - title: The equipartition theorem
-      - title: Worked examples
+      - title: The Boltzmann distribution and the partition function
+        page: canonical-ensemble
+      - title: Thermodynamics from the partition function
+        page: canonical-thermodynamics
+      - title: Independent particles and the classical ideal gas
+        page: independent-particles
+      - title: "Example: paramagnetism"
+        page: paramagnetism
+      - title: "Example: oscillators and diatomic molecules"
+        page: oscillators-and-molecules
+      - title: "Worked examples: the canonical ensemble"
+        page: canonical-examples
 
   - title: The grand canonical ensemble
     sections:
-      - title: The grand canonical partition function
-      - title: Worked examples
+      - title: The grand canonical ensemble
+        page: grand-canonical-ensemble
+      - title: "Examples: adsorption and sites that hold particles"
+        page: grand-canonical-sites
+      - title: "Examples: vapour pressure and the lattice gas"
+        page: vapour-pressure-lattice-gas
 
   - title: Quantum statistics
     sections:
-      - title: The density matrix
-      - title: Identical particles
-      - title: Counting states in small systems
+      - title: Identical particles and counting states
+        page: counting-quantum-states
       - title: The most probable distribution
+        page: most-probable-distribution
+      - title: The Bose–Einstein and Fermi–Dirac distributions
+        page: quantum-distributions
       - title: Density of states
-      - title: Ideal quantum gases in three dimensions
-      - title: Worked examples
+        page: density-of-states
 
   - title: The ideal Fermi gas
     sections:
       - title: The Fermi gas at zero temperature
+        page: fermi-gas-zero-temperature
       - title: "Low-temperature behaviour: the Sommerfeld expansion"
+        page: sommerfeld-expansion
       - title: "An exact result: the 2D Fermi gas"
+        page: fermi-gas-2d
       - title: Pauli paramagnetism
-      - title: Worked examples
+        page: pauli-paramagnetism
+      - title: "Worked examples: the ideal Fermi gas"
+        page: fermi-gas-examples
 
   - title: The ideal Bose gas
     sections:
       - title: Saturation of excited states
+        page: bose-saturation
       - title: Bose–Einstein condensation
+        page: bose-einstein-condensation
       - title: "The photon gas: black-body radiation"
+        page: photon-gas
       - title: "Phonons: the Debye model"
-      - title: Worked examples
+        page: debye-model
+      - title: "Worked examples: the ideal Bose gas"
+        page: bose-gas-examples
 
   - title: Phase transitions
     sections:

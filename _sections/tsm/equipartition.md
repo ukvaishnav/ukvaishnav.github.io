@@ -130,7 +130,7 @@ The left panel shows a histogram of the particle positions together with the Bol
 {% include find-page.html slug="demo-langevin-well" %}
 *Curious how the heat bath is simulated? See [{{ found_page.title }}]({{ found_page.url | relative_url }}): the Langevin equation, the algorithm, and why the averages oscillate at first.*
 
-*How it works:* the Langevin equations and the algorithm used to solve them are explained on the page [Demo: particles in a well with a heat bath]({% include section-url.html slug="demo-heat-bath" %}).
+*How it works:* the Langevin equations and the algorithm used to solve them are explained on the page [Demo: particles in a well with a heat bath]({% include section-url.html slug="demo-langevin-well" %}).
 
 In the starting state every particle is at rest, displaced to the point where $V = 3k_BT$: all the energy is potential and there is far too much of it. At first all the particles swing together, so the average kinetic and potential energies oscillate wildly. Gradually the particles fall out of step (in a non-harmonic well, the period depends on the amplitude) and the bath removes the excess energy. The averages settle at
 
@@ -208,4 +208,4 @@ We will get the same answer once more from the canonical ensemble, by calculatin
 
 </details>
 
-<script src="{{ '/assets/js/equipartition-demos.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/demos.js' | relative_url }}" defer></script>

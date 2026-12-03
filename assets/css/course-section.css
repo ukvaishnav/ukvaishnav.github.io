@@ -186,3 +186,22 @@
 @media (max-width: 700px) {
   .demo-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Figures ----------------------------------------------------------------- */
+
+.section-body figure.section-figure {
+  margin: 2rem 0;
+}
+.section-body figure.section-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.section-body figure.section-figure figcaption {
+  max-width: 40rem;
+  margin: 0.7rem auto 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--muted);
+}

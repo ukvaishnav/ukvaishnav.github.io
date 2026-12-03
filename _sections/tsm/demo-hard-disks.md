@@ -190,4 +190,4 @@ None of these is an equilibrium state. Every disk starts with the same speed (fo
 
 </details>
 
-<script src="{{ '/assets/js/equipartition-demos.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/demos.js' | relative_url }}" defer></script>

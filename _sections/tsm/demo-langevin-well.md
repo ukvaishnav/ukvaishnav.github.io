@@ -115,7 +115,7 @@ $$
 
 These ensemble averages fluctuate because $M$ is finite. In equilibrium the spread of $p^2/2m$ about its average is $k_BT/\sqrt{2}$, so the average over 500 particles fluctuates by about $(k_BT/\sqrt{2})/\sqrt{500} \approx 0.03\,k_BT$. To make the trend clearer, each curve is smoothed with an exponential moving average, $s \to s + 0.15\,(\text{new value} - s)$, applied once per frame.
 
-**Histogram.** The positions are sorted into 41 equal bins between $-q_{\max}$ and $q_{\max}$, where $V(q_{\max}) \approx 6k_BT$. A particle is very unlikely to be outside this range in equilibrium, since $e^{-6} \approx 0.0025$. The bar heights are smoothed over frames in the same way (factor 0.1). The dashed curve is $e^{-V(q)/k_BT}$, normalised so that it predicts the expected number of particles in each bin. The faint grey curve in the background is the potential $V(q)$.
+**Histogram.** The positions are sorted into 41 equal bins between $-q_{\max}$ and $q_{\max}$, where $V(q_{\max}) \approx 6k_BT$. A particle is very unlikely to be outside this range in equilibrium, since $e^{-6} \approx 0.0025$. The bar heights are smoothed over frames in the same way (factor 0.1). The dashed curve is $e^{-V(q)/k_BT}$, normalised so that it predicts the expected number of particles in each bin. The vertical scale is fixed by this curve, so it stays put while the histogram changes; bars taller than the panel, such as the two spikes of the displaced starting state, are cut off at the top. The faint grey curve in the background is the potential $V(q)$.
 
 As in the other demo, the time axis always shows the whole run: when the chart fills up, every other point is dropped and points are recorded half as often from then on.
 
@@ -157,4 +157,4 @@ For $\alpha = 2$ every particle has the same period, so dephasing comes only fro
 
 </details>
 
-<script src="{{ '/assets/js/equipartition-demos.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/demos.js' | relative_url }}" defer></script>
