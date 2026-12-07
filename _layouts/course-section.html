@@ -81,7 +81,8 @@ layout: default
 
 <article class="section-page">
 
-  {%- if course %}
+  {%- comment -%} Top breadcrumb only on side pages; ordinary sections use the Contents link in the pager below. {%- endcomment -%}
+  {%- if course and parent_page %}
   <nav class="section-crumb" aria-label="Course">
     <a href="{{ course.url | relative_url }}">{{ course.title }}</a>
     {%- if parent_page %}

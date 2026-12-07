@@ -3,7 +3,7 @@ title: Thermodynamics and Statistical Mechanics
 permalink: /teaching/tsm/
 order: 1
 layout: course-notes
-preparing: true        # listed under "In preparation"; replace with `complete: true` when finished
+complete: true        # listed under "In preparation"; replace with `complete: true` when finished
 level: Postgraduate
 description: From the laws of thermodynamics and probability to ensembles, quantum statistics, phase transitions, and an introduction to non-equilibrium physics.
 chapters:
@@ -46,7 +46,7 @@ chapters:
       - title: The Joule–Thomson expansion
         page: joule-thomson
 
-  - title: Phase equilibria and phase transitions
+  - title: Phase equilibria and phase transitions in thermodynamics
     sections:
       - title: Phases and phase diagrams
         page: phases
@@ -165,14 +165,20 @@ chapters:
       - title: "Worked examples: the ideal Bose gas"
         page: bose-gas-examples
 
-  - title: Phase transitions
+  - title: Phase transitions in statistical mechanics
     sections:
-      - title: Classifying phase transitions
-      - title: Real gases and the van der Waals equation
+      - title: "Order parameters, symmetry breaking and critical exponents"
+        page: order-parameters-and-exponents
+      - title: "The van der Waals equation from the partition function, and the lattice gas"
+        page: van-der-waals-statistical
       - title: The Ising model
+        page: ising-model
       - title: Mean-field theory
-      - title: Landau theory, critical exponents and universality
-      - title: Worked examples
+        page: mean-field-theory
+      - title: "Critical exponents, scaling and universality"
+        page: critical-exponents-universality
+      - title: "Worked examples: phase transitions and the Ising model"
+        page: ising-examples
 
   - title: Non-equilibrium statistical mechanics
     sections:

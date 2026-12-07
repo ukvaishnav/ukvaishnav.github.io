@@ -1,7 +1,11 @@
 {%- comment -%}
   Outputs the URL of the section page whose file name is include.slug.
-  Used by the course-section layout; expects `section_pages` to be set.
+  Works both in the course-section layout (which sets `section_pages`) and
+  inside the Markdown of a section, where the layout has not run yet.
 {%- endcomment -%}
+{%- unless section_pages -%}
+  {%- assign section_pages = site.documents | where: "layout", "course-section" -%}
+{%- endunless -%}
 {%- for p in section_pages -%}
   {%- if p.slug -%}
     {%- assign pslug = p.slug -%}
