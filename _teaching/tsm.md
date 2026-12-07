@@ -78,16 +78,24 @@ chapters:
       - title: Random walks in two dimensions, with memory, and diffusion
         page: random-walks-and-diffusion
       - title: The central limit theorem
+        page: central-limit-theorem
 
   - title: Kinetic theory of gases
     sections:
       - title: The Maxwell velocity distribution
+        page: maxwell-velocity-distribution
       - title: Speed and energy distributions
+        page: speed-energy-distributions
       - title: "Collisions with a wall: flux, pressure and effusion"
+        page: wall-collisions-effusion
       - title: Mean free path and collision rate
+        page: mean-free-path
       - title: Transport coefficients
+        page: transport-coefficients
       - title: Doppler broadening
-      - title: Worked examples
+        page: doppler-broadening
+      - title: "Worked examples: kinetic theory"
+        page: kinetic-examples
 
   - title: The microcanonical ensemble
     sections:
@@ -183,11 +191,17 @@ chapters:
   - title: Non-equilibrium statistical mechanics
     sections:
       - title: From random walks to diffusion
+        page: diffusion-and-einstein-relation
       - title: The Langevin equation and fluctuation–dissipation
+        page: langevin-equation
       - title: Johnson–Nyquist noise
+        page: johnson-nyquist-noise
       - title: Fokker–Planck and master equations
+        page: fokker-planck-equation
       - title: The Boltzmann transport equation
+        page: boltzmann-equation
       - title: Onsager reciprocal relations
+        page: onsager-relations
 
 hero_image: /assets/images/teaching/advanced-statistical-mechanics.svg
 hero_alt: Lecture board with statistical-mechanics equations and diagrams
