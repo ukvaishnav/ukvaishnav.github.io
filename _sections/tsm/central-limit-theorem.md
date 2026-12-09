@@ -36,6 +36,18 @@ What the CLT adds is the *shape*: it is Gaussian.
 
 For the uniform distribution the sum of just two variables has a triangular distribution, and $N = 10$ is indistinguishable from a Gaussian by eye. The exponential distribution is skewed, so it takes longer, but it gets there. For coin flips, the sum takes discrete values, and the points lie on the Gaussian curve.
 
+### Try it yourself
+
+The simulation below draws many independent sums $S_N$, standardises each one to $Z_N$, and plots the histogram against the limiting curve. The numbers underneath compare the sample with what the CLT predicts. Things to try:
+
+- Pick the **uniform** distribution and increase $N$ from 1 to 2 to 10. Watch the skewness and excess kurtosis go to zero.
+- Pick the **exponential** or the **rare event** and compare how large $N$ must be before the skewness is small. This is the $1/\sqrt N$ correction from the section on convergence below.
+- Pick the **coin** and look at the tails with 50,000 sums. The fraction with $\lvert Z\rvert<1.96$ is close to 0.95, but the far tails are poorly sampled, which is where the CLT fails.
+- Pick the **Lorentzian** and increase $N$. Nothing happens: the average of $N$ values has the same distribution as one value, and the variance never settles.
+
+<div class="clt-sim"></div>
+<script src="{{ '/assets/js/clt-simulation.js' | relative_url }}" defer></script>
+
 ## Proof with the characteristic function
 
 The simplest proof uses the **characteristic function**, the Fourier transform of the distribution:
@@ -87,13 +99,13 @@ The theorem is about the limit $N\to\infty$, but for a physicist what matters is
 
 - **Near the centre**, convergence is fast. The leading correction to the Gaussian is proportional to the **skewness** $\gamma = \langle(x-\mu)^3\rangle/\sigma^3$ of a single variable and decreases as $1/\sqrt N$. If the distribution is symmetric ($\gamma = 0$), as for the coin flip, the correction is smaller and is $O(1/N)$.
 - **In the tails**, convergence is slow. The CLT describes fluctuations of order $\sigma\sqrt N$, and it fails for the far tails, at distances of order $N\sigma$ (so-called large deviations). For example, the probability that all $N$ coins fall heads is $2^{-N}$, whereas the Gaussian approximation gives $e^{-N/2}$, which is quite different. Large deviations are the subject of the theory behind Boltzmann's formula $S = k_B\ln\Omega$: the distribution of a macroscopic variable is $e^{N s(x)}$, which is a Gaussian only near its maximum.
-- The **Berry–Esseen theorem** gives a bound: if $\langle|x - \mu|^3\rangle = \rho$ is finite, the largest error in the cumulative distribution function is at most $C\rho/(\sigma^3\sqrt N)$, with a constant $C<0.5$.
+- The **Berry–Esseen theorem** gives a bound: if $\langle\lvert x - \mu\rvert^3\rangle = \rho$ is finite, the largest error in the cumulative distribution function is at most $C\rho/(\sigma^3\sqrt N)$, with a constant $C<0.5$.
 
 ## When the theorem fails
 
 The conditions matter. The CLT can fail for three reasons.
 
-1. **Infinite variance.** For the [Lorentzian distribution]({% include section-url.html slug="common-distributions" %}) the variance does not exist, and the average of $N$ Lorentzian variables has exactly the same Lorentzian distribution as one of them: its characteristic function is $e^{-\Gamma|k|}$, and $[e^{-\Gamma|k|/N}]^N = e^{-\Gamma|k|}$. Averaging does not narrow it. Sums of variables with heavy power-law tails $P(x)\sim|x|^{-1-\alpha}$ with $0<\alpha<2$ converge instead to **Lévy stable distributions**, which are also found for anomalous diffusion (see the section on [diffusion and the Einstein relation]({% include section-url.html slug="diffusion-and-einstein-relation" %})).
+1. **Infinite variance.** For the [Lorentzian distribution]({% include section-url.html slug="common-distributions" %}) the variance does not exist, and the average of $N$ Lorentzian variables has exactly the same Lorentzian distribution as one of them: its characteristic function is $e^{-\Gamma\lvert k\rvert}$, and $[e^{-\Gamma\lvert k\rvert/N}]^N = e^{-\Gamma\lvert k\rvert}$. Averaging does not narrow it. Sums of variables with heavy power-law tails $P(x)\sim\lvert x\rvert^{-1-\alpha}$ with $0<\alpha<2$ converge instead to **Lévy stable distributions**, which are also found for anomalous diffusion (see the section on [diffusion and the Einstein relation]({% include section-url.html slug="diffusion-and-einstein-relation" %})).
 2. **Strong correlations.** If the variables are not independent, the variance of the sum is not $N\sigma^2$. If the correlations are short-ranged, the CLT survives with a modified variance (the random walk with memory in the section on [random walks and diffusion]({% include section-url.html slug="random-walks-and-diffusion" %}) is an example). Near a critical point, correlations extend over the entire system and the fluctuations become non-Gaussian.
 3. **A few variables dominate.** If a single term is much larger than the others, the sum is not a sum of many small contributions. (The theorem has versions, due to Lindeberg and Lyapunov, in which the variables need not be identically distributed, provided no single one dominates.)
 
@@ -119,7 +131,7 @@ The conditions matter. The CLT can fail for three reasons.
 4. Show that the characteristic function of the Gaussian with mean $\mu$ and variance $\sigma^2$ is $e^{ik\mu - \sigma^2k^2/2}$, and use it to show directly that the sum of two independent Gaussians is Gaussian.
 5. A random variable takes the values $+1$ and $-1$ with equal probability. Find its characteristic function, and use it to find the characteristic function of the sum of $N$ such variables. Show that $\phi_{Z_N}(k)\to e^{-k^2/2}$.
 6. Estimate the relative fluctuation of the kinetic energy of $N = 10^{22}$ molecules of a monatomic ideal gas.
-7. Show that the average of $N$ independent Lorentzian variables with the characteristic function $e^{-\Gamma|k|}$ has the same distribution as a single variable. Why does this not contradict the CLT?
+7. Show that the average of $N$ independent Lorentzian variables with the characteristic function $e^{-\Gamma\lvert k\rvert}$ has the same distribution as a single variable. Why does this not contradict the CLT?
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -130,6 +142,6 @@ The conditions matter. The CLT can fail for three reasons.
 4. $\phi(k) = \int\frac{dx}{\sqrt{2\pi\sigma^2}}e^{-(x-\mu)^2/2\sigma^2}e^{ikx}$. Put $x = \mu + y$ and complete the square: $\phi = e^{ik\mu}e^{-\sigma^2k^2/2}$. For two independent Gaussians the characteristic functions multiply: $e^{ik(\mu_1+\mu_2) - (\sigma_1^2+\sigma_2^2)k^2/2}$, the characteristic function of a Gaussian with mean $\mu_1 + \mu_2$ and variance $\sigma_1^2 + \sigma_2^2$.
 5. $\phi(k) = \tfrac12e^{ik} + \tfrac12e^{-ik} = \cos k$. For the sum, $\cos^Nk$. For the standardised sum ($\mu = 0$, $\sigma = 1$), $\phi_{Z_N}(k) = \cos^N(k/\sqrt N) = \left(1 - \frac{k^2}{2N} + O(N^{-2})\right)^N\to e^{-k^2/2}$.
 6. $\Delta E/\langle E\rangle = \sqrt{2/(3N)} = \sqrt{6.7\times10^{-23}} = 8\times10^{-12}$.
-7. The characteristic function of the average $\bar x = \frac1N\sum x_i$ is $[\phi(k/N)]^N = [e^{-\Gamma|k|/N}]^N = e^{-\Gamma|k|}$, the same as for a single variable. The CLT requires a finite variance, and the Lorentzian distribution decays as $1/x^2$, so $\langle x^2\rangle$ diverges: the theorem does not apply.
+7. The characteristic function of the average $\bar x = \frac1N\sum x_i$ is $[\phi(k/N)]^N = [e^{-\Gamma\lvert k\rvert/N}]^N = e^{-\Gamma\lvert k\rvert}$, the same as for a single variable. The CLT requires a finite variance, and the Lorentzian distribution decays as $1/x^2$, so $\langle x^2\rangle$ diverges: the theorem does not apply.
 
 </details>
