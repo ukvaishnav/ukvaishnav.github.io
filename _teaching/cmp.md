@@ -103,8 +103,6 @@ chapters:
       - title: Berry phase and the quantum Hall effect
         page: quantum-hall
 ---
-These notes cover condensed matter physics: crystal structure, diffraction, lattice vibrations, free electrons, band theory, semiconductors and superconductivity, along with dielectrics, spin waves and the quantum Hall effect.
+These notes grew out of my teaching of condensed matter physics to master's-level students. The subject is vast, and these notes are an introduction rather than a complete treatment. Each section first develops the standard material of an undergraduate or M.Sc. course. A **Going deeper** part then takes the topic to the level of a first graduate course, along the lines of Ashcroft and Mermin. Topics the lectures never reached, such as dielectrics, spin waves and the quantum Hall effect, are written from scratch.
 
-Each section first develops the standard material of an undergraduate or M.Sc. course. A **Going deeper** part then takes the topic to the level of a first graduate course, along the lines of Ashcroft and Mermin. They suit advanced undergraduate, M.Sc. and early graduate students.
-
-The main references are Kittel, *Introduction to Solid State Physics*; Ashcroft and Mermin, *Solid State Physics*; Puri and Babbar, *Solid State Physics*; and Streetman and Banerjee, *Solid State Electronic Devices*.
+The main references for these notes are Kittel, *Introduction to Solid State Physics*; Ashcroft and Mermin, *Solid State Physics*; Puri and Babbar, *Solid State Physics*; and Streetman and Banerjee, *Solid State Electronic Devices*.

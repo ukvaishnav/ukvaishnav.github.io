@@ -100,6 +100,6 @@ chapters:
 hero_image: /assets/images/teaching/electromagnetic-theory.svg
 hero_alt: Lecture board with electromagnetic-theory equations and diagrams
 ---
-These notes cover electromagnetic theory from electrostatics through to radiation, and go further than the entrance exams require. They suit advanced undergraduate, M.Sc. and early graduate students.
+These notes grew out of a full course of lectures on electromagnetic theory that I taught to students preparing for physics entrance examinations in India. I wanted to organise them into a proper set of notes.
 
 Every section has the same three parts. The main text develops the theory with worked examples at the level of Griffiths, *Introduction to Electrodynamics*, which is enough for the entrance exams. A **Going deeper** part takes the same topic to the level of Jackson, *Classical Electrodynamics*, for M.Sc. and graduate students. **Exercises** at the end, many from past exam papers, come with answers.

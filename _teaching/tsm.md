@@ -206,6 +206,6 @@ chapters:
 hero_image: /assets/images/teaching/advanced-statistical-mechanics.svg
 hero_alt: Lecture board with statistical-mechanics equations and diagrams
 ---
-These notes cover thermodynamics and equilibrium statistical mechanics, from the basics of probability through the ensembles to quantum statistics. They pay particular attention to the points where students most often get stuck, and assume undergraduate-level thermal physics. The topics chosen are appropriate for M.Sc. and early graduate students.
+These notes grew out of several years of teaching physics students. They also owe a great deal to the courses I took as a student, and to my time as a teaching assistant for Advanced Statistical Mechanics at ICTS. Explaining the subject to students forced me to confront my own doubts and misconceptions, and the notes try to address exactly the points where students tend to get stuck.
 
 If you spot an error or have a suggestion, please let me know through this short [feedback form](https://forms.gle/1SGhp5zwhVB9aKch7).
