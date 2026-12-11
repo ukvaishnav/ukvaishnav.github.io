@@ -1,9 +1,9 @@
 ---
 title: Nonequilibrium Statistical Mechanics
-order: 2
+order: 4
 layout: course-notes
 preparing: true        # replace with `complete: true` when finished
-level: Postgraduate
+level: Research
 description: Stochastic dynamics, linear response, kinetic theory, hydrodynamics, fluctuating hydrodynamics, and dynamic scaling.
 chapters:
   - title: Foundations

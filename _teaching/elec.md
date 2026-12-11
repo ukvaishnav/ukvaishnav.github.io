@@ -1,6 +1,6 @@
 ---
 title: Electronics
-order: 3
+order: 5
 layout: course-notes
 preparing: true        # replace with `complete: true` when finished
 level: Postgraduate
