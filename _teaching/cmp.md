@@ -103,9 +103,8 @@ chapters:
       - title: Berry phase and the quantum Hall effect
         page: quantum-hall
 ---
+These notes cover condensed matter physics: crystal structure, diffraction, lattice vibrations, free electrons, band theory, semiconductors and superconductivity, along with dielectrics, spin waves and the quantum Hall effect.
 
-I taught this course as a series of 29 live lectures to students preparing for CSIR-NET and GATE. The lectures followed the NET syllabus closely: crystal structure, diffraction, lattice vibrations, free electrons, band theory, semiconductors and superconductivity, with past exam problems worked at the end of most topics.
-
-These notes start from those lectures and go further. Each section first covers what an exam asks for, then a "Going deeper" part that brings the topic to the level of a first graduate course, along the lines of Ashcroft and Mermin. Topics the lectures did not reach, such as dielectrics, spin waves and the quantum Hall effect, are written from scratch.
+Each section first develops the standard material of an undergraduate or M.Sc. course. A **Going deeper** part then takes the topic to the level of a first graduate course, along the lines of Ashcroft and Mermin. They suit advanced undergraduate, M.Sc. and early graduate students.
 
 The main references are Kittel, *Introduction to Solid State Physics*; Ashcroft and Mermin, *Solid State Physics*; Puri and Babbar, *Solid State Physics*; and Streetman and Banerjee, *Solid State Electronic Devices*.

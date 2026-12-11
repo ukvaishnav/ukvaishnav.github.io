@@ -27,7 +27,6 @@ permalink: /teaching/
   <h2 id="courses">Courses</h2>
   {% assign courses = site.teaching | where: "complete", true | sort: "order" %}
   {% if courses.size > 0 %}
-  <p>Each course reads like a short book: a contents page, then one page per section, in order, with interactive demos where they help.</p>
   <ul>
     {% for item in courses %}
     <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% if item.taught %} · {{ item.taught }}{% endif %}{% if item.level %} · {{ item.level }}{% endif %}</li>
